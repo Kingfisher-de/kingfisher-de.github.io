@@ -863,6 +863,10 @@
         {
             "start": "2026-07-15",
             "end": "2026-07-22"
+        },
+        {
+            "start": "2027-07-21",
+            "end": "2027-07-28"
         }
     ],
     "Awoostria": [
@@ -1676,6 +1680,10 @@
         {
             "start": "2026-03-06",
             "end": "2026-03-06"
+        },
+        {
+            "start": "2027-04-16",
+            "end": "2027-04-16"
         }
     ],
     "Stuttgarter Furry-Stammtisch": {
@@ -1912,6 +1920,10 @@
         {
             "start": "2026-07-09",
             "end": "2026-07-13"
+        },
+        {
+            "start": "2027-07-15",
+            "end": "2027-07-19"
         }
     ],
     "Linux-Infotag Augsburg": [
@@ -2833,6 +2845,10 @@
             "machine_readable_location": "51.32088,9.49504",
             "frequency": "Irregular",
             "genre": "Chaos-Event"
+        },
+        {
+            "start": "2026-10-24",
+            "end": "2026-10-25"
         }
     ],
     "RhönDance": [
@@ -3537,6 +3553,10 @@
         {
             "start": "2026-09-25",
             "end": "2026-09-26"
+        },
+        {
+            "start": "2027-04-07",
+            "end": "2027-04-10"
         }
     ],
     "t3chfest": [
@@ -3561,6 +3581,10 @@
             "human_readable_location": "Berlin, Germany",
             "start": "2026-03-16",
             "end": "2026-03-17"
+        },
+        {
+            "start": "2027-03-02",
+            "end": "2027-03-03"
         }
     ],
     "German Perl/Raku Workshop": [
@@ -3669,6 +3693,10 @@
             "human_readable_location": "Brussels, Belgium",
             "start": "2026-04-21",
             "end": "2026-04-23"
+        },
+        {
+            "start": "2027-04-13",
+            "end": "2027-04-15"
         }
     ],
     "Libre Graphics Meeting": [
@@ -3717,6 +3745,10 @@
             "human_readable_location": "Gothenburg, Sweden",
             "start": "2026-04-27",
             "end": "2026-04-28"
+        },
+        {
+            "start": "2027-04-19",
+            "end": "2027-04-20"
         }
     ],
     "stackconf": [
@@ -4513,6 +4545,10 @@
             "genre": "IT-Event",
             "start": "2026-10-15",
             "end": "2026-10-16"
+        },
+        {
+            "start": "2027-02-03",
+            "end": "2027-02-03"
         }
     ],
     "Open Technology Research (OTR) Symposium": [
@@ -4902,5 +4938,158 @@
             "human_readable_location": "Brussels, Belgium",
             "machine_readable_location": "50.8467372,4.3524930"
         }
-    ]
+    ],
+    "Le Campus du Libre": [
+        {
+            "link": "https://www.campus-du-libre.org/",
+            "foss_events_link": "https://foss.events/2026/11-21-le-campus-du-libre.html",
+            "frequency": "Yearly",
+            "genre": "IT-Event",
+            "start": "2026-11-21",
+            "end": "2026-11-21",
+            "human_readable_location": "Lyon, France",
+            "machine_readable_location": "45.7813351,4.8748664"
+        }
+    ],
+    "Freedom Fest": [
+        {
+            "link": "https://freedomfest.now/",
+            "foss_events_link": "https://foss.events/2026/11-21-freedom-fest.html",
+            "frequency": "Yearly",
+            "genre": "IT-Event",
+            "start": "2026-11-21",
+            "end": "2026-11-21",
+            "human_readable_location": "Manchester, United Kingdom",
+            "machine_readable_location": "53.474,-2.2347"
+        }
+    ],
+    "Thüringer Hackspace Tag": [
+        {
+            "link": "https://technikkultur-erfurt.de/bytespeicher/",
+            "start": "2026-10-24",
+            "end": "2026-10-25",
+            "frequency": "Yearly",
+            "genre": "Chaos-Event",
+            "human_readable_location": "Erfurt, Thüringen",
+            "machine_readable_location": "50.9827725,11.0394147"
+        }
+    ],
+    "DrupalCamp Spain": [
+        {
+            "link": "https://2026.drupalcamp.es",
+            "foss_events_link": "https://foss.events/2026/11-19-drupalcamp-spain-2026.html",
+            "frequency": "Yearly",
+            "genre": "Chaos-Event",
+            "start": "2026-11-19",
+            "end": "2026-11-21",
+            "human_readable_location": "Madrid, Spain",
+            "machine_readable_location": "40.398368,-3.686262"
+        }
+    ],
+    "Odak": [
+        {
+            "link": "https://odak.oyd.org.tr/2026/en/",
+            "foss_events_link": "https://foss.events/2026/12-13-odak-2026.html",
+            "frequency": "Yearly",
+            "genre": "IT-Event",
+            "start": "2026-12-13",
+            "end": "2026-12-13",
+            "human_readable_location": "Istanbul, Turkey",
+            "machine_readable_location": "40.988573,29.025817"
+        }
+    ],
+    "OpenFest": [
+        {
+            "link": "https://www.openfest.org/2026/en/",
+            "foss_events_link": "https://foss.events/2026/11-07-openfest.html",
+            "frequency": "Yearly",
+            "genre": "IT-Event",
+            "start": "2026-11-07",
+            "end": "2026-11-08",
+            "human_readable_location": "Sofia, Bulgaria",
+            "machine_readable_location": "42.67028,23.350735"
+        }
+    ],
+    "OSBA Connect": [
+        {
+            "link": "https://osb-alliance.de/veranstaltungen/osba-connect-2026",
+            "foss_events_link": "https://foss.events/2026/11-12-osba-connect-2026.html",
+            "frequency": "Yearly",
+            "genre": "IT-Event",
+            "start": "2026-11-12",
+            "end": "2026-11-12",
+            "human_readable_location": "Berlin, Germany",
+            "machine_readable_location": "52.5180081,13.4398566"
+        }
+    ],
+    "DuckDB × MySQL Day": [
+        {
+            "link": "https://oursqlfoundation.org/events/duckdb-mysql-day/",
+            "foss_events_link": "https://foss.events/2026/11-17-duckdb-x-mysql-day.html",
+            "genre": "IT-Event",
+            "frequency": "Yearly",
+            "start": "2026-11-17",
+            "end": "2026-11-17"
+        }
+    ],
+    "FOSSapalooza": [
+        {
+            "link": "https://fosstodon.org/",
+            "foss_events_link": "https://foss.events/2027/01-29-fossapalooza.html",
+            "frequency": "Yearly",
+            "genre": "IT-Event",
+            "start": "2027-01-29",
+            "end": "2027-01-29",
+            "human_readable_location": "Brussels, Belgium",
+            "machine_readable_location": "50.8442159,4.3474247"
+        }
+    ],
+    "BachoTeX": [
+        {
+            "link": "https://bachotex.gust.org.pl/index_en.html",
+            "foss_events_link": "https://foss.events/2027/04-27-bachotex.html",
+            "frequency": "Yearly",
+            "genre": "IT-Event",
+            "start": "2027-04-27",
+            "end": "2027-05-02",
+            "human_readable_location": "Brodnica, Poland",
+            "machine_readable_location": "53.2887,19.4764"
+        }
+    ],
+    "SMJG Stuttgart": {
+        "link": "https://smjg.org/treffs/stuttgart/",
+        "genre": "Misc.",
+        "input_location": "Stuttgart, Baden-Württemberg",
+        "date_rule": [
+            "Monthly",
+            "Saturday",
+            "3"
+        ],
+        "human_readable_location": "Stuttgart, Baden-Württemberg",
+        "machine_readable_location": "48.7784485,9.1800132"
+    },
+    "SMJG Freiburg": {
+        "link": "https://smjg.org/treffs/freiburg/",
+        "genre": "Misc.",
+        "input_location": "Freiburg, Baden-Württemberg",
+        "date_rule": [
+            "Monthly",
+            "Saturday",
+            "2"
+        ],
+        "human_readable_location": "Freiburg im Breisgau, Baden-Württemberg",
+        "machine_readable_location": "47.9960901,7.8494005"
+    },
+    "SMJG Karlsruhe": {
+        "link": "https://smjg.org/treffs/karlsruhe/",
+        "genre": "Misc.",
+        "input_location": "Karlsruhe, Baden-Württemberg",
+        "date_rule": [
+            "Monthly",
+            "Saturday",
+            "2"
+        ],
+        "human_readable_location": "Karlsruhe, Baden-Württemberg",
+        "machine_readable_location": "49.0068705,8.4034195"
+    }
 }
