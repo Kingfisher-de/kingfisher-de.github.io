@@ -23,6 +23,69 @@
             "end": "2026-09-14",
             "human_readable_location": "Darmstadt, Hesse",
             "machine_readable_location": "49.87771,8.65501"
+        },
+        {
+            "link": "https://2024.mrmcd.net",
+            "start": "2024-10-03 00:00:00+02:00",
+            "end": "2024-10-07 00:00:00+02:00",
+            "human_readable_location": "Darmstadt, Hesse",
+            "machine_readable_location": "49.87771,8.65501"
+        },
+        {
+            "link": "https://2025.mrmcd.net/",
+            "start": "2025-09-12 00:00:00+02:00",
+            "end": "2025-09-15 00:00:00+02:00",
+            "human_readable_location": "Darmstadt, Hesse",
+            "machine_readable_location": "49.87771,8.65501"
+        },
+        {
+            "link": "https://2026.mrmcd.net/",
+            "start": "2026-09-11 00:00:00+02:00",
+            "end": "2026-09-14 00:00:00+02:00",
+            "human_readable_location": "Darmstadt, Hesse",
+            "machine_readable_location": "49.87771,8.65501"
+        },
+        {
+            "link": "https://2024.mrmcd.net",
+            "start": "2024-10-03 00:00:00+02:00",
+            "end": "2024-10-07 00:00:00+02:00",
+            "human_readable_location": "Darmstadt, Hesse",
+            "machine_readable_location": "49.87771,8.65501"
+        },
+        {
+            "link": "https://2025.mrmcd.net/",
+            "start": "2025-09-12 00:00:00+02:00",
+            "end": "2025-09-15 00:00:00+02:00",
+            "human_readable_location": "Darmstadt, Hesse",
+            "machine_readable_location": "49.87771,8.65501"
+        },
+        {
+            "link": "https://2026.mrmcd.net/",
+            "start": "2026-09-11 00:00:00+02:00",
+            "end": "2026-09-14 00:00:00+02:00",
+            "human_readable_location": "Darmstadt, Hesse",
+            "machine_readable_location": "49.87771,8.65501"
+        },
+        {
+            "link": "https://2024.mrmcd.net",
+            "start": "2024-10-03 00:00:00+02:00",
+            "end": "2024-10-07 00:00:00+02:00",
+            "human_readable_location": "Darmstadt, Hesse",
+            "machine_readable_location": "49.87771,8.65501"
+        },
+        {
+            "link": "https://2025.mrmcd.net/",
+            "start": "2025-09-12 00:00:00+02:00",
+            "end": "2025-09-15 00:00:00+02:00",
+            "human_readable_location": "Darmstadt, Hesse",
+            "machine_readable_location": "49.87771,8.65501"
+        },
+        {
+            "link": "https://2026.mrmcd.net/",
+            "start": "2026-09-11 00:00:00+02:00",
+            "end": "2026-09-14 00:00:00+02:00",
+            "human_readable_location": "Darmstadt, Hesse",
+            "machine_readable_location": "49.87771,8.65501"
         }
     ],
     "FSCK": [
@@ -48,6 +111,69 @@
             "link": "https://events.ctbk.de/",
             "start": "2026-05-08",
             "end": "2026-05-11",
+            "human_readable_location": "VVG der Stadt Backnang, Baden-Württemberg",
+            "machine_readable_location": "48.9486615,9.4342080"
+        },
+        {
+            "link": "https://events.ctbk.de/fsck-2024/",
+            "start": "2024-05-03 00:00:00+02:00",
+            "end": "2024-05-06 00:00:00+02:00",
+            "human_readable_location": "Backnang, Baden-Württemberg",
+            "machine_readable_location": "48.94887,9.43436"
+        },
+        {
+            "link": "https://wiki.ctbk.de/FSCK2025",
+            "start": "2025-05-09 00:00:00+02:00",
+            "end": "2025-05-12 00:00:00+02:00",
+            "human_readable_location": "Backnang, Baden-Württemberg",
+            "machine_readable_location": "48.94887,9.43436"
+        },
+        {
+            "link": "https://events.ctbk.de/",
+            "start": "2026-05-08 00:00:00+02:00",
+            "end": "2026-05-11 00:00:00+02:00",
+            "human_readable_location": "VVG der Stadt Backnang, Baden-Württemberg",
+            "machine_readable_location": "48.9486615,9.4342080"
+        },
+        {
+            "link": "https://events.ctbk.de/fsck-2024/",
+            "start": "2024-05-03 00:00:00+02:00",
+            "end": "2024-05-06 00:00:00+02:00",
+            "human_readable_location": "Backnang, Baden-Württemberg",
+            "machine_readable_location": "48.94887,9.43436"
+        },
+        {
+            "link": "https://wiki.ctbk.de/FSCK2025",
+            "start": "2025-05-09 00:00:00+02:00",
+            "end": "2025-05-12 00:00:00+02:00",
+            "human_readable_location": "Backnang, Baden-Württemberg",
+            "machine_readable_location": "48.94887,9.43436"
+        },
+        {
+            "link": "https://events.ctbk.de/",
+            "start": "2026-05-08 00:00:00+02:00",
+            "end": "2026-05-11 00:00:00+02:00",
+            "human_readable_location": "VVG der Stadt Backnang, Baden-Württemberg",
+            "machine_readable_location": "48.9486615,9.4342080"
+        },
+        {
+            "link": "https://events.ctbk.de/fsck-2024/",
+            "start": "2024-05-03 00:00:00+02:00",
+            "end": "2024-05-06 00:00:00+02:00",
+            "human_readable_location": "Backnang, Baden-Württemberg",
+            "machine_readable_location": "48.94887,9.43436"
+        },
+        {
+            "link": "https://wiki.ctbk.de/FSCK2025",
+            "start": "2025-05-09 00:00:00+02:00",
+            "end": "2025-05-12 00:00:00+02:00",
+            "human_readable_location": "Backnang, Baden-Württemberg",
+            "machine_readable_location": "48.94887,9.43436"
+        },
+        {
+            "link": "https://events.ctbk.de/",
+            "start": "2026-05-08 00:00:00+02:00",
+            "end": "2026-05-11 00:00:00+02:00",
             "human_readable_location": "VVG der Stadt Backnang, Baden-Württemberg",
             "machine_readable_location": "48.9486615,9.4342080"
         }
@@ -145,6 +271,27 @@
         {
             "start": "2027-02-12",
             "end": "2027-02-14"
+        },
+        {
+            "link": "https://www.mountainbytes.ch/",
+            "start": "2024-02-16 00:00:00+01:00",
+            "end": "2024-02-19 00:00:00+01:00",
+            "human_readable_location": "Cham, Switzerland",
+            "machine_readable_location": "47.18075,8.45984"
+        },
+        {
+            "link": "https://www.mountainbytes.ch/",
+            "start": "2024-02-16 00:00:00+01:00",
+            "end": "2024-02-19 00:00:00+01:00",
+            "human_readable_location": "Cham, Switzerland",
+            "machine_readable_location": "47.18075,8.45984"
+        },
+        {
+            "link": "https://www.mountainbytes.ch/",
+            "start": "2024-02-16 00:00:00+01:00",
+            "end": "2024-02-19 00:00:00+01:00",
+            "human_readable_location": "Cham, Switzerland",
+            "machine_readable_location": "47.18075,8.45984"
         }
     ],
     "NordicFuzzCon": [
@@ -232,6 +379,90 @@
         {
             "start": "2027-03-20",
             "end": "2027-03-21"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2024/",
+            "start": "2024-03-16 00:00:00+01:00",
+            "end": "2024-03-17 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2025",
+            "start": "2025-03-22 00:00:00+01:00",
+            "end": "2025-03-24 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2026",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-30 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2027",
+            "start": "2027-03-20 00:00:00+01:00",
+            "end": "2027-03-22 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2024/",
+            "start": "2024-03-16 00:00:00+01:00",
+            "end": "2024-03-17 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2025",
+            "start": "2025-03-22 00:00:00+01:00",
+            "end": "2025-03-24 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2026",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-30 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2027",
+            "start": "2027-03-20 00:00:00+01:00",
+            "end": "2027-03-22 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2024/",
+            "start": "2024-03-16 00:00:00+01:00",
+            "end": "2024-03-17 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2025",
+            "start": "2025-03-22 00:00:00+01:00",
+            "end": "2025-03-24 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2026",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-30 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chemnitzer.linux-tage.de/2027",
+            "start": "2027-03-20 00:00:00+01:00",
+            "end": "2027-03-22 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
         }
     ],
     "CloudFest": [
@@ -324,6 +555,90 @@
             "end": "2026-04-07",
             "human_readable_location": "Koblenz, Rheinland-Pfalz",
             "machine_readable_location": "50.3635804,7.5582885"
+        },
+        {
+            "link": "https://eh20.easterhegg.eu/",
+            "start": "2023-04-07 00:00:00+02:00",
+            "end": "2023-04-11 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.58331,10.02179"
+        },
+        {
+            "link": "https://eh21.easterhegg.eu/",
+            "start": "2024-03-29 00:00:00+01:00",
+            "end": "2024-04-02 00:00:00+02:00",
+            "human_readable_location": "Regensburg, Bavaria",
+            "machine_readable_location": "49.00236,12.09738"
+        },
+        {
+            "link": "https://eh22.easterhegg.eu/",
+            "start": "2025-04-18 00:00:00+02:00",
+            "end": "2025-04-22 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.58331,10.02179"
+        },
+        {
+            "link": "https://eh23.easterhegg.eu/",
+            "start": "2026-04-03 00:00:00+02:00",
+            "end": "2026-04-07 00:00:00+02:00",
+            "human_readable_location": "Koblenz, Rheinland-Pfalz",
+            "machine_readable_location": "50.3635804,7.5582885"
+        },
+        {
+            "link": "https://eh20.easterhegg.eu/",
+            "start": "2023-04-07 00:00:00+02:00",
+            "end": "2023-04-11 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.58331,10.02179"
+        },
+        {
+            "link": "https://eh21.easterhegg.eu/",
+            "start": "2024-03-29 00:00:00+01:00",
+            "end": "2024-04-02 00:00:00+02:00",
+            "human_readable_location": "Regensburg, Bavaria",
+            "machine_readable_location": "49.00236,12.09738"
+        },
+        {
+            "link": "https://eh22.easterhegg.eu/",
+            "start": "2025-04-18 00:00:00+02:00",
+            "end": "2025-04-22 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.58331,10.02179"
+        },
+        {
+            "link": "https://eh23.easterhegg.eu/",
+            "start": "2026-04-03 00:00:00+02:00",
+            "end": "2026-04-07 00:00:00+02:00",
+            "human_readable_location": "Koblenz, Rheinland-Pfalz",
+            "machine_readable_location": "50.3635804,7.5582885"
+        },
+        {
+            "link": "https://eh20.easterhegg.eu/",
+            "start": "2023-04-07 00:00:00+02:00",
+            "end": "2023-04-11 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.58331,10.02179"
+        },
+        {
+            "link": "https://eh21.easterhegg.eu/",
+            "start": "2024-03-29 00:00:00+01:00",
+            "end": "2024-04-02 00:00:00+02:00",
+            "human_readable_location": "Regensburg, Bavaria",
+            "machine_readable_location": "49.00236,12.09738"
+        },
+        {
+            "link": "https://eh22.easterhegg.eu/",
+            "start": "2025-04-18 00:00:00+02:00",
+            "end": "2025-04-22 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.58331,10.02179"
+        },
+        {
+            "link": "https://eh23.easterhegg.eu/",
+            "start": "2026-04-03 00:00:00+02:00",
+            "end": "2026-04-07 00:00:00+02:00",
+            "human_readable_location": "Koblenz, Rheinland-Pfalz",
+            "machine_readable_location": "50.3635804,7.5582885"
         }
     ],
     "Grazer Linuxtage": [
@@ -345,6 +660,27 @@
         {
             "start": "2027-04-02",
             "end": "2027-04-03"
+        },
+        {
+            "link": "https://www.linuxtage.at/",
+            "start": "2026-04-10 00:00:00+02:00",
+            "end": "2026-04-12 00:00:00+02:00",
+            "human_readable_location": "Graz, Österreich",
+            "machine_readable_location": "47.05811,15.46078"
+        },
+        {
+            "link": "https://www.linuxtage.at/",
+            "start": "2026-04-10 00:00:00+02:00",
+            "end": "2026-04-12 00:00:00+02:00",
+            "human_readable_location": "Graz, Österreich",
+            "machine_readable_location": "47.05811,15.46078"
+        },
+        {
+            "link": "https://www.linuxtage.at/",
+            "start": "2026-04-10 00:00:00+02:00",
+            "end": "2026-04-12 00:00:00+02:00",
+            "human_readable_location": "Graz, Österreich",
+            "machine_readable_location": "47.05811,15.46078"
         }
     ],
     "Linuxwochen Eisenstadt": [
@@ -399,6 +735,27 @@
             "end": "2024-04-28 (afternoon)",
             "expected_attendees": "50",
             "dev_comment": "Source for expected_attendees: I mailed them."
+        },
+        {
+            "link": "https://unfuck.eu/",
+            "start": "2024-04-26 00:00:00+02:00",
+            "end": "2024-04-27 00:00:00+02:00",
+            "human_readable_location": "Furtwangen, Baden-Württemberg",
+            "machine_readable_location": "48.05126,8.20777"
+        },
+        {
+            "link": "https://unfuck.eu/",
+            "start": "2024-04-26 00:00:00+02:00",
+            "end": "2024-04-27 00:00:00+02:00",
+            "human_readable_location": "Furtwangen, Baden-Württemberg",
+            "machine_readable_location": "48.05126,8.20777"
+        },
+        {
+            "link": "https://unfuck.eu/",
+            "start": "2024-04-26 00:00:00+02:00",
+            "end": "2024-04-27 00:00:00+02:00",
+            "human_readable_location": "Furtwangen, Baden-Württemberg",
+            "machine_readable_location": "48.05126,8.20777"
         }
     ],
     "Furry Weekend Holland": [
@@ -495,6 +852,48 @@
         {
             "start": "2026-07-16",
             "end": "2026-07-19"
+        },
+        {
+            "link": "https://www.emfcamp.org/",
+            "start": "2024-05-30 00:00:00+02:00",
+            "end": "2024-06-03 00:00:00+02:00",
+            "human_readable_location": "Eastnor, England",
+            "machine_readable_location": "52.03824,-2.37980"
+        },
+        {
+            "link": "https://www.emfcamp.org/",
+            "start": "2026-07-16 00:00:00+02:00",
+            "end": "2026-07-20 00:00:00+02:00",
+            "human_readable_location": "England",
+            "machine_readable_location": "52.03834,-2.37976"
+        },
+        {
+            "link": "https://www.emfcamp.org/",
+            "start": "2024-05-30 00:00:00+02:00",
+            "end": "2024-06-03 00:00:00+02:00",
+            "human_readable_location": "Eastnor, England",
+            "machine_readable_location": "52.03824,-2.37980"
+        },
+        {
+            "link": "https://www.emfcamp.org/",
+            "start": "2026-07-16 00:00:00+02:00",
+            "end": "2026-07-20 00:00:00+02:00",
+            "human_readable_location": "England",
+            "machine_readable_location": "52.03834,-2.37976"
+        },
+        {
+            "link": "https://www.emfcamp.org/",
+            "start": "2024-05-30 00:00:00+02:00",
+            "end": "2024-06-03 00:00:00+02:00",
+            "human_readable_location": "Eastnor, England",
+            "machine_readable_location": "52.03824,-2.37980"
+        },
+        {
+            "link": "https://www.emfcamp.org/",
+            "start": "2026-07-16 00:00:00+02:00",
+            "end": "2026-07-20 00:00:00+02:00",
+            "human_readable_location": "England",
+            "machine_readable_location": "52.03834,-2.37976"
         }
     ],
     "GPN": [
@@ -522,6 +921,69 @@
             "end": "2026-06-08",
             "human_readable_location": "Karlsruhe, Baden-Württemberg",
             "machine_readable_location": "49.00113,8.38402"
+        },
+        {
+            "link": "https://entropia.de/GPN22",
+            "start": "2024-05-30 00:00:00+02:00",
+            "end": "2024-06-03 00:00:00+02:00",
+            "human_readable_location": "Karlsruhe, Baden-Württemberg",
+            "machine_readable_location": "49.00113,8.38402"
+        },
+        {
+            "link": "https://entropia.de/GPN23",
+            "start": "2025-06-19 00:00:00+02:00",
+            "end": "2025-06-23 00:00:00+02:00",
+            "human_readable_location": "Karlsruhe, Baden-Württemberg",
+            "machine_readable_location": "49.00113,8.38402"
+        },
+        {
+            "link": "https://entropia.de/GPN24",
+            "start": "2026-06-04 00:00:00+02:00",
+            "end": "2026-06-08 00:00:00+02:00",
+            "human_readable_location": "Karlsruhe, Baden-Württemberg",
+            "machine_readable_location": "49.00113,8.38402"
+        },
+        {
+            "link": "https://entropia.de/GPN22",
+            "start": "2024-05-30 00:00:00+02:00",
+            "end": "2024-06-03 00:00:00+02:00",
+            "human_readable_location": "Karlsruhe, Baden-Württemberg",
+            "machine_readable_location": "49.00113,8.38402"
+        },
+        {
+            "link": "https://entropia.de/GPN23",
+            "start": "2025-06-19 00:00:00+02:00",
+            "end": "2025-06-23 00:00:00+02:00",
+            "human_readable_location": "Karlsruhe, Baden-Württemberg",
+            "machine_readable_location": "49.00113,8.38402"
+        },
+        {
+            "link": "https://entropia.de/GPN24",
+            "start": "2026-06-04 00:00:00+02:00",
+            "end": "2026-06-08 00:00:00+02:00",
+            "human_readable_location": "Karlsruhe, Baden-Württemberg",
+            "machine_readable_location": "49.00113,8.38402"
+        },
+        {
+            "link": "https://entropia.de/GPN22",
+            "start": "2024-05-30 00:00:00+02:00",
+            "end": "2024-06-03 00:00:00+02:00",
+            "human_readable_location": "Karlsruhe, Baden-Württemberg",
+            "machine_readable_location": "49.00113,8.38402"
+        },
+        {
+            "link": "https://entropia.de/GPN23",
+            "start": "2025-06-19 00:00:00+02:00",
+            "end": "2025-06-23 00:00:00+02:00",
+            "human_readable_location": "Karlsruhe, Baden-Württemberg",
+            "machine_readable_location": "49.00113,8.38402"
+        },
+        {
+            "link": "https://entropia.de/GPN24",
+            "start": "2026-06-04 00:00:00+02:00",
+            "end": "2026-06-08 00:00:00+02:00",
+            "human_readable_location": "Karlsruhe, Baden-Württemberg",
+            "machine_readable_location": "49.00113,8.38402"
         }
     ],
     "IGER(ia)": [
@@ -533,6 +995,27 @@
             "frequency": "Yearly",
             "start": "2024-06-07",
             "end": "2024-06-09"
+        },
+        {
+            "link": "https://fairydust.reisen",
+            "start": "2024-06-07 00:00:00+02:00",
+            "end": "2024-06-10 00:00:00+02:00",
+            "human_readable_location": "Bamberg, Bavaria",
+            "machine_readable_location": "49.89601,10.91980"
+        },
+        {
+            "link": "https://fairydust.reisen",
+            "start": "2024-06-07 00:00:00+02:00",
+            "end": "2024-06-10 00:00:00+02:00",
+            "human_readable_location": "Bamberg, Bavaria",
+            "machine_readable_location": "49.89601,10.91980"
+        },
+        {
+            "link": "https://fairydust.reisen",
+            "start": "2024-06-07 00:00:00+02:00",
+            "end": "2024-06-10 00:00:00+02:00",
+            "human_readable_location": "Bamberg, Bavaria",
+            "machine_readable_location": "49.89601,10.91980"
         }
     ],
     "ZuriHac": [
@@ -585,6 +1068,69 @@
             "link": "https://www.vvoid.camp",
             "start": "2026-07-09",
             "end": "2026-07-13",
+            "human_readable_location": "Bavaria",
+            "machine_readable_location": "48.77301,13.46755"
+        },
+        {
+            "link": "https://www.vvoid.camp",
+            "start": "2024-06-13 00:00:00+02:00",
+            "end": "2024-06-17 00:00:00+02:00",
+            "human_readable_location": "Bavaria",
+            "machine_readable_location": "48.77301,13.46755"
+        },
+        {
+            "link": "https://www.vvoid.camp",
+            "start": "2025-07-17 00:00:00+02:00",
+            "end": "2025-07-21 00:00:00+02:00",
+            "human_readable_location": "Bavaria",
+            "machine_readable_location": "48.77301,13.46755"
+        },
+        {
+            "link": "https://www.vvoid.camp",
+            "start": "2026-07-09 00:00:00+02:00",
+            "end": "2026-07-13 00:00:00+02:00",
+            "human_readable_location": "Bavaria",
+            "machine_readable_location": "48.77301,13.46755"
+        },
+        {
+            "link": "https://www.vvoid.camp",
+            "start": "2024-06-13 00:00:00+02:00",
+            "end": "2024-06-17 00:00:00+02:00",
+            "human_readable_location": "Bavaria",
+            "machine_readable_location": "48.77301,13.46755"
+        },
+        {
+            "link": "https://www.vvoid.camp",
+            "start": "2025-07-17 00:00:00+02:00",
+            "end": "2025-07-21 00:00:00+02:00",
+            "human_readable_location": "Bavaria",
+            "machine_readable_location": "48.77301,13.46755"
+        },
+        {
+            "link": "https://www.vvoid.camp",
+            "start": "2026-07-09 00:00:00+02:00",
+            "end": "2026-07-13 00:00:00+02:00",
+            "human_readable_location": "Bavaria",
+            "machine_readable_location": "48.77301,13.46755"
+        },
+        {
+            "link": "https://www.vvoid.camp",
+            "start": "2024-06-13 00:00:00+02:00",
+            "end": "2024-06-17 00:00:00+02:00",
+            "human_readable_location": "Bavaria",
+            "machine_readable_location": "48.77301,13.46755"
+        },
+        {
+            "link": "https://www.vvoid.camp",
+            "start": "2025-07-17 00:00:00+02:00",
+            "end": "2025-07-21 00:00:00+02:00",
+            "human_readable_location": "Bavaria",
+            "machine_readable_location": "48.77301,13.46755"
+        },
+        {
+            "link": "https://www.vvoid.camp",
+            "start": "2026-07-09 00:00:00+02:00",
+            "end": "2026-07-13 00:00:00+02:00",
             "human_readable_location": "Bavaria",
             "machine_readable_location": "48.77301,13.46755"
         }
@@ -674,6 +1220,27 @@
             "expected_attendees": "300",
             "start": "2026-07-04",
             "end": "2026-07-04"
+        },
+        {
+            "link": "https://www.tuebix.org/2025/programm/",
+            "start": "2025-07-05 00:00:00+02:00",
+            "end": "2025-07-06 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.5348276,9.0710960"
+        },
+        {
+            "link": "https://www.tuebix.org/2025/programm/",
+            "start": "2025-07-05 00:00:00+02:00",
+            "end": "2025-07-06 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.5348276,9.0710960"
+        },
+        {
+            "link": "https://www.tuebix.org/2025/programm/",
+            "start": "2025-07-05 00:00:00+02:00",
+            "end": "2025-07-06 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.5348276,9.0710960"
         }
     ],
     "Hack an der Ruhr": [
@@ -706,6 +1273,69 @@
             "end": "2026-06-29",
             "human_readable_location": "Dortmund, North Rhine-Westphalia",
             "machine_readable_location": "51.41905,7.50523"
+        },
+        {
+            "link": "https://hadr.un-hack-bar.de",
+            "start": "2024-06-28 00:00:00+02:00",
+            "end": "2024-07-01 00:00:00+02:00",
+            "human_readable_location": "Schwerte, North Rhine-Westphalia",
+            "machine_readable_location": "51.46315,7.56777"
+        },
+        {
+            "link": "https://hadr.un-hack-bar.de/",
+            "start": "2025-07-19 00:00:00+02:00",
+            "end": "2025-07-21 00:00:00+02:00",
+            "human_readable_location": "Dortmund, North Rhine-Westphalia",
+            "machine_readable_location": "51.41905,7.50523"
+        },
+        {
+            "link": "https://hadr.un-hack-bar.de/",
+            "start": "2026-06-26 00:00:00+02:00",
+            "end": "2026-06-29 00:00:00+02:00",
+            "human_readable_location": "Dortmund, North Rhine-Westphalia",
+            "machine_readable_location": "51.41905,7.50523"
+        },
+        {
+            "link": "https://hadr.un-hack-bar.de",
+            "start": "2024-06-28 00:00:00+02:00",
+            "end": "2024-07-01 00:00:00+02:00",
+            "human_readable_location": "Schwerte, North Rhine-Westphalia",
+            "machine_readable_location": "51.46315,7.56777"
+        },
+        {
+            "link": "https://hadr.un-hack-bar.de/",
+            "start": "2025-07-19 00:00:00+02:00",
+            "end": "2025-07-21 00:00:00+02:00",
+            "human_readable_location": "Dortmund, North Rhine-Westphalia",
+            "machine_readable_location": "51.41905,7.50523"
+        },
+        {
+            "link": "https://hadr.un-hack-bar.de/",
+            "start": "2026-06-26 00:00:00+02:00",
+            "end": "2026-06-29 00:00:00+02:00",
+            "human_readable_location": "Dortmund, North Rhine-Westphalia",
+            "machine_readable_location": "51.41905,7.50523"
+        },
+        {
+            "link": "https://hadr.un-hack-bar.de",
+            "start": "2024-06-28 00:00:00+02:00",
+            "end": "2024-07-01 00:00:00+02:00",
+            "human_readable_location": "Schwerte, North Rhine-Westphalia",
+            "machine_readable_location": "51.46315,7.56777"
+        },
+        {
+            "link": "https://hadr.un-hack-bar.de/",
+            "start": "2025-07-19 00:00:00+02:00",
+            "end": "2025-07-21 00:00:00+02:00",
+            "human_readable_location": "Dortmund, North Rhine-Westphalia",
+            "machine_readable_location": "51.41905,7.50523"
+        },
+        {
+            "link": "https://hadr.un-hack-bar.de/",
+            "start": "2026-06-26 00:00:00+02:00",
+            "end": "2026-06-29 00:00:00+02:00",
+            "human_readable_location": "Dortmund, North Rhine-Westphalia",
+            "machine_readable_location": "51.41905,7.50523"
         }
     ],
     "CoSin": [
@@ -734,6 +1364,69 @@
             "link": "https://cosin.ch",
             "start": "2026-06-12",
             "end": "2026-06-15",
+            "human_readable_location": "Biel, Switzerland",
+            "machine_readable_location": "47.14429,7.24994"
+        },
+        {
+            "link": "https://cosin.ch",
+            "start": "2024-06-28 00:00:00+02:00",
+            "end": "2024-07-01 00:00:00+02:00",
+            "human_readable_location": "Biel, Switzerland",
+            "machine_readable_location": "47.14429,7.24994"
+        },
+        {
+            "link": "https://cosin.ch",
+            "start": "2025-05-29 00:00:00+02:00",
+            "end": "2025-06-02 00:00:00+02:00",
+            "human_readable_location": "Biel, Switzerland",
+            "machine_readable_location": "47.14429,7.24994"
+        },
+        {
+            "link": "https://cosin.ch",
+            "start": "2026-06-12 00:00:00+02:00",
+            "end": "2026-06-15 00:00:00+02:00",
+            "human_readable_location": "Biel, Switzerland",
+            "machine_readable_location": "47.14429,7.24994"
+        },
+        {
+            "link": "https://cosin.ch",
+            "start": "2024-06-28 00:00:00+02:00",
+            "end": "2024-07-01 00:00:00+02:00",
+            "human_readable_location": "Biel, Switzerland",
+            "machine_readable_location": "47.14429,7.24994"
+        },
+        {
+            "link": "https://cosin.ch",
+            "start": "2025-05-29 00:00:00+02:00",
+            "end": "2025-06-02 00:00:00+02:00",
+            "human_readable_location": "Biel, Switzerland",
+            "machine_readable_location": "47.14429,7.24994"
+        },
+        {
+            "link": "https://cosin.ch",
+            "start": "2026-06-12 00:00:00+02:00",
+            "end": "2026-06-15 00:00:00+02:00",
+            "human_readable_location": "Biel, Switzerland",
+            "machine_readable_location": "47.14429,7.24994"
+        },
+        {
+            "link": "https://cosin.ch",
+            "start": "2024-06-28 00:00:00+02:00",
+            "end": "2024-07-01 00:00:00+02:00",
+            "human_readable_location": "Biel, Switzerland",
+            "machine_readable_location": "47.14429,7.24994"
+        },
+        {
+            "link": "https://cosin.ch",
+            "start": "2025-05-29 00:00:00+02:00",
+            "end": "2025-06-02 00:00:00+02:00",
+            "human_readable_location": "Biel, Switzerland",
+            "machine_readable_location": "47.14429,7.24994"
+        },
+        {
+            "link": "https://cosin.ch",
+            "start": "2026-06-12 00:00:00+02:00",
+            "end": "2026-06-15 00:00:00+02:00",
             "human_readable_location": "Biel, Switzerland",
             "machine_readable_location": "47.14429,7.24994"
         }
@@ -795,6 +1488,69 @@
             "end": "2026-07-26",
             "human_readable_location": "Gifhorn, Lower Saxony",
             "machine_readable_location": "52.46286,10.60452"
+        },
+        {
+            "link": "https://hackenopenair.de/",
+            "start": "2024-07-09 00:00:00+02:00",
+            "end": "2024-07-14 00:00:00+02:00",
+            "human_readable_location": "Gifhorn, Lower Saxony",
+            "machine_readable_location": "52.46286,10.60452"
+        },
+        {
+            "link": "https://hackenopenair.de/",
+            "start": "2025-07-01 00:00:00+02:00",
+            "end": "2025-07-06 00:00:00+02:00",
+            "human_readable_location": "Gifhorn, Lower Saxony",
+            "machine_readable_location": "52.46286,10.60452"
+        },
+        {
+            "link": "https://hackenopenair.de/",
+            "start": "2026-07-21 00:00:00+02:00",
+            "end": "2026-07-26 00:00:00+02:00",
+            "human_readable_location": "Dannenbüttel, Niedersachsen",
+            "machine_readable_location": "52.4840968,10.6533502"
+        },
+        {
+            "link": "https://hackenopenair.de/",
+            "start": "2024-07-09 00:00:00+02:00",
+            "end": "2024-07-14 00:00:00+02:00",
+            "human_readable_location": "Gifhorn, Lower Saxony",
+            "machine_readable_location": "52.46286,10.60452"
+        },
+        {
+            "link": "https://hackenopenair.de/",
+            "start": "2025-07-01 00:00:00+02:00",
+            "end": "2025-07-06 00:00:00+02:00",
+            "human_readable_location": "Gifhorn, Lower Saxony",
+            "machine_readable_location": "52.46286,10.60452"
+        },
+        {
+            "link": "https://hackenopenair.de/",
+            "start": "2026-07-21 00:00:00+02:00",
+            "end": "2026-07-26 00:00:00+02:00",
+            "human_readable_location": "Dannenbüttel, Niedersachsen",
+            "machine_readable_location": "52.4840968,10.6533502"
+        },
+        {
+            "link": "https://hackenopenair.de/",
+            "start": "2024-07-09 00:00:00+02:00",
+            "end": "2024-07-14 00:00:00+02:00",
+            "human_readable_location": "Gifhorn, Lower Saxony",
+            "machine_readable_location": "52.46286,10.60452"
+        },
+        {
+            "link": "https://hackenopenair.de/",
+            "start": "2025-07-01 00:00:00+02:00",
+            "end": "2025-07-06 00:00:00+02:00",
+            "human_readable_location": "Gifhorn, Lower Saxony",
+            "machine_readable_location": "52.46286,10.60452"
+        },
+        {
+            "link": "https://hackenopenair.de/",
+            "start": "2026-07-21 00:00:00+02:00",
+            "end": "2026-07-26 00:00:00+02:00",
+            "human_readable_location": "Dannenbüttel, Niedersachsen",
+            "machine_readable_location": "52.4840968,10.6533502"
         }
     ],
     "Südstaaten Furdance": [
@@ -867,6 +1623,48 @@
         {
             "start": "2027-07-21",
             "end": "2027-07-28"
+        },
+        {
+            "link": "https://bornhack.dk/",
+            "start": "2024-07-17 00:00:00+02:00",
+            "end": "2024-07-25 00:00:00+02:00",
+            "human_readable_location": "Funen, Denmark",
+            "machine_readable_location": "55.38709,9.94022"
+        },
+        {
+            "link": "https://bornhack.dk/bornhack-2025/",
+            "start": "2025-07-16 00:00:00+02:00",
+            "end": "2025-07-24 00:00:00+02:00",
+            "human_readable_location": "Gelsted, Denmark",
+            "machine_readable_location": "55.38565,9.93894"
+        },
+        {
+            "link": "https://bornhack.dk/",
+            "start": "2024-07-17 00:00:00+02:00",
+            "end": "2024-07-25 00:00:00+02:00",
+            "human_readable_location": "Funen, Denmark",
+            "machine_readable_location": "55.38709,9.94022"
+        },
+        {
+            "link": "https://bornhack.dk/bornhack-2025/",
+            "start": "2025-07-16 00:00:00+02:00",
+            "end": "2025-07-24 00:00:00+02:00",
+            "human_readable_location": "Gelsted, Denmark",
+            "machine_readable_location": "55.38565,9.93894"
+        },
+        {
+            "link": "https://bornhack.dk/",
+            "start": "2024-07-17 00:00:00+02:00",
+            "end": "2024-07-25 00:00:00+02:00",
+            "human_readable_location": "Funen, Denmark",
+            "machine_readable_location": "55.38709,9.94022"
+        },
+        {
+            "link": "https://bornhack.dk/bornhack-2025/",
+            "start": "2025-07-16 00:00:00+02:00",
+            "end": "2025-07-24 00:00:00+02:00",
+            "human_readable_location": "Gelsted, Denmark",
+            "machine_readable_location": "55.38565,9.93894"
         }
     ],
     "Awoostria": [
@@ -936,6 +1734,69 @@
             "link": "https://froscon.org/",
             "start": "2026-08-15",
             "end": "2026-08-16"
+        },
+        {
+            "link": "https://froscon.org/",
+            "start": "2024-08-17 00:00:00+02:00",
+            "end": "2024-08-19 00:00:00+02:00",
+            "human_readable_location": "Sankt Augistin, North Rhine-Westphalia",
+            "machine_readable_location": "50.78056,7.18215"
+        },
+        {
+            "link": "https://froscon.org/",
+            "start": "2025-08-16 00:00:00+02:00",
+            "end": "2025-08-18 00:00:00+02:00",
+            "human_readable_location": "Sankt Augistin, North Rhine-Westphalia",
+            "machine_readable_location": "50.78056,7.18215"
+        },
+        {
+            "link": "https://froscon.org/",
+            "start": "2026-08-15 00:00:00+02:00",
+            "end": "2026-08-17 00:00:00+02:00",
+            "human_readable_location": "Sankt Augistin, North Rhine-Westphalia",
+            "machine_readable_location": "50.78056,7.18215"
+        },
+        {
+            "link": "https://froscon.org/",
+            "start": "2024-08-17 00:00:00+02:00",
+            "end": "2024-08-19 00:00:00+02:00",
+            "human_readable_location": "Sankt Augistin, North Rhine-Westphalia",
+            "machine_readable_location": "50.78056,7.18215"
+        },
+        {
+            "link": "https://froscon.org/",
+            "start": "2025-08-16 00:00:00+02:00",
+            "end": "2025-08-18 00:00:00+02:00",
+            "human_readable_location": "Sankt Augistin, North Rhine-Westphalia",
+            "machine_readable_location": "50.78056,7.18215"
+        },
+        {
+            "link": "https://froscon.org/",
+            "start": "2026-08-15 00:00:00+02:00",
+            "end": "2026-08-17 00:00:00+02:00",
+            "human_readable_location": "Sankt Augistin, North Rhine-Westphalia",
+            "machine_readable_location": "50.78056,7.18215"
+        },
+        {
+            "link": "https://froscon.org/",
+            "start": "2024-08-17 00:00:00+02:00",
+            "end": "2024-08-19 00:00:00+02:00",
+            "human_readable_location": "Sankt Augistin, North Rhine-Westphalia",
+            "machine_readable_location": "50.78056,7.18215"
+        },
+        {
+            "link": "https://froscon.org/",
+            "start": "2025-08-16 00:00:00+02:00",
+            "end": "2025-08-18 00:00:00+02:00",
+            "human_readable_location": "Sankt Augistin, North Rhine-Westphalia",
+            "machine_readable_location": "50.78056,7.18215"
+        },
+        {
+            "link": "https://froscon.org/",
+            "start": "2026-08-15 00:00:00+02:00",
+            "end": "2026-08-17 00:00:00+02:00",
+            "human_readable_location": "Sankt Augistin, North Rhine-Westphalia",
+            "machine_readable_location": "50.78056,7.18215"
         }
     ],
     "WAMP": [
@@ -952,6 +1813,48 @@
             "link": "https://westwood.camp/",
             "start": "2025-08-28",
             "end": "2025-09-01",
+            "human_readable_location": "Rotenhain, Rhineland-Palatinate",
+            "machine_readable_location": "50.60370,7.88163"
+        },
+        {
+            "link": "https://westwood.camp",
+            "start": "2024-08-22 00:00:00+02:00",
+            "end": "2024-08-26 00:00:00+02:00",
+            "human_readable_location": "Westerwald, Rhineland-Palatinate",
+            "machine_readable_location": "50.60369,7.88162"
+        },
+        {
+            "link": "https://westwood.camp/",
+            "start": "2025-08-28 00:00:00+02:00",
+            "end": "2025-09-01 00:00:00+02:00",
+            "human_readable_location": "Rotenhain, Rhineland-Palatinate",
+            "machine_readable_location": "50.60370,7.88163"
+        },
+        {
+            "link": "https://westwood.camp",
+            "start": "2024-08-22 00:00:00+02:00",
+            "end": "2024-08-26 00:00:00+02:00",
+            "human_readable_location": "Westerwald, Rhineland-Palatinate",
+            "machine_readable_location": "50.60369,7.88162"
+        },
+        {
+            "link": "https://westwood.camp/",
+            "start": "2025-08-28 00:00:00+02:00",
+            "end": "2025-09-01 00:00:00+02:00",
+            "human_readable_location": "Rotenhain, Rhineland-Palatinate",
+            "machine_readable_location": "50.60370,7.88163"
+        },
+        {
+            "link": "https://westwood.camp",
+            "start": "2024-08-22 00:00:00+02:00",
+            "end": "2024-08-26 00:00:00+02:00",
+            "human_readable_location": "Westerwald, Rhineland-Palatinate",
+            "machine_readable_location": "50.60369,7.88162"
+        },
+        {
+            "link": "https://westwood.camp/",
+            "start": "2025-08-28 00:00:00+02:00",
+            "end": "2025-09-01 00:00:00+02:00",
             "human_readable_location": "Rotenhain, Rhineland-Palatinate",
             "machine_readable_location": "50.60370,7.88163"
         }
@@ -972,6 +1875,48 @@
             "link": "https://hack-mas.at/",
             "start": "2026-08-27",
             "end": "2026-08-31",
+            "human_readable_location": "Lower Austria",
+            "machine_readable_location": "48.42572,15.21708"
+        },
+        {
+            "link": "https://hack-mas.at/",
+            "start": "2024-08-28 00:00:00+02:00",
+            "end": "2024-09-02 00:00:00+02:00",
+            "human_readable_location": "Lower Austria",
+            "machine_readable_location": "48.42572,15.21708"
+        },
+        {
+            "link": "https://hack-mas.at/",
+            "start": "2026-08-27 00:00:00+02:00",
+            "end": "2026-08-31 00:00:00+02:00",
+            "human_readable_location": "Lower Austria",
+            "machine_readable_location": "48.42572,15.21708"
+        },
+        {
+            "link": "https://hack-mas.at/",
+            "start": "2024-08-28 00:00:00+02:00",
+            "end": "2024-09-02 00:00:00+02:00",
+            "human_readable_location": "Lower Austria",
+            "machine_readable_location": "48.42572,15.21708"
+        },
+        {
+            "link": "https://hack-mas.at/",
+            "start": "2026-08-27 00:00:00+02:00",
+            "end": "2026-08-31 00:00:00+02:00",
+            "human_readable_location": "Lower Austria",
+            "machine_readable_location": "48.42572,15.21708"
+        },
+        {
+            "link": "https://hack-mas.at/",
+            "start": "2024-08-28 00:00:00+02:00",
+            "end": "2024-09-02 00:00:00+02:00",
+            "human_readable_location": "Lower Austria",
+            "machine_readable_location": "48.42572,15.21708"
+        },
+        {
+            "link": "https://hack-mas.at/",
+            "start": "2026-08-27 00:00:00+02:00",
+            "end": "2026-08-31 00:00:00+02:00",
             "human_readable_location": "Lower Austria",
             "machine_readable_location": "48.42572,15.21708"
         }
@@ -1056,6 +2001,69 @@
         {
             "start": "2026-09-18",
             "end": "2026-09-20"
+        },
+        {
+            "link": "https://www.datenspuren.de/2024/",
+            "start": "2024-09-20 00:00:00+02:00",
+            "end": "2024-09-23 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.08155,13.727819"
+        },
+        {
+            "link": "https://datenspuren.de/",
+            "start": "2025-09-19 00:00:00+02:00",
+            "end": "2025-09-22 00:00:00+02:00",
+            "human_readable_location": "Dresden, Sachsen",
+            "machine_readable_location": "51.0810994,13.7287766"
+        },
+        {
+            "link": "https://datenspuren.de/",
+            "start": "2026-09-18 00:00:00+02:00",
+            "end": "2026-09-21 00:00:00+02:00",
+            "human_readable_location": "Dresden, Sachsen",
+            "machine_readable_location": "51.0810994,13.7287766"
+        },
+        {
+            "link": "https://www.datenspuren.de/2024/",
+            "start": "2024-09-20 00:00:00+02:00",
+            "end": "2024-09-23 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.08155,13.727819"
+        },
+        {
+            "link": "https://datenspuren.de/",
+            "start": "2025-09-19 00:00:00+02:00",
+            "end": "2025-09-22 00:00:00+02:00",
+            "human_readable_location": "Dresden, Sachsen",
+            "machine_readable_location": "51.0810994,13.7287766"
+        },
+        {
+            "link": "https://datenspuren.de/",
+            "start": "2026-09-18 00:00:00+02:00",
+            "end": "2026-09-21 00:00:00+02:00",
+            "human_readable_location": "Dresden, Sachsen",
+            "machine_readable_location": "51.0810994,13.7287766"
+        },
+        {
+            "link": "https://www.datenspuren.de/2024/",
+            "start": "2024-09-20 00:00:00+02:00",
+            "end": "2024-09-23 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.08155,13.727819"
+        },
+        {
+            "link": "https://datenspuren.de/",
+            "start": "2025-09-19 00:00:00+02:00",
+            "end": "2025-09-22 00:00:00+02:00",
+            "human_readable_location": "Dresden, Sachsen",
+            "machine_readable_location": "51.0810994,13.7287766"
+        },
+        {
+            "link": "https://datenspuren.de/",
+            "start": "2026-09-18 00:00:00+02:00",
+            "end": "2026-09-21 00:00:00+02:00",
+            "human_readable_location": "Dresden, Sachsen",
+            "machine_readable_location": "51.0810994,13.7287766"
         }
     ],
     "H-Con": [
@@ -1145,6 +2153,90 @@
             "link": "",
             "start": "2026-12-27",
             "end": "2026-12-31"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2023/",
+            "start": "2023-12-27 00:00:00+01:00",
+            "end": "2023-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.56160,9.98601"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2024/",
+            "start": "2024-12-27 00:00:00+01:00",
+            "end": "2024-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.56160,9.98601"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2025/",
+            "start": "2025-12-27 00:00:00+01:00",
+            "end": "2025-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.56160,9.98601"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2026/",
+            "start": "2026-12-27 00:00:00+01:00",
+            "end": "2026-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.5631705,9.9754858"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2023/",
+            "start": "2023-12-27 00:00:00+01:00",
+            "end": "2023-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.56160,9.98601"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2024/",
+            "start": "2024-12-27 00:00:00+01:00",
+            "end": "2024-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.56160,9.98601"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2025/",
+            "start": "2025-12-27 00:00:00+01:00",
+            "end": "2025-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.56160,9.98601"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2026/",
+            "start": "2026-12-27 00:00:00+01:00",
+            "end": "2026-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.5631705,9.9754858"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2023/",
+            "start": "2023-12-27 00:00:00+01:00",
+            "end": "2023-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.56160,9.98601"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2024/",
+            "start": "2024-12-27 00:00:00+01:00",
+            "end": "2024-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.56160,9.98601"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2025/",
+            "start": "2025-12-27 00:00:00+01:00",
+            "end": "2025-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.56160,9.98601"
+        },
+        {
+            "link": "https://events.ccc.de/congress/2026/",
+            "start": "2026-12-27 00:00:00+01:00",
+            "end": "2026-12-31 00:00:00+01:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.5631705,9.9754858"
         }
     ],
     "Tübinger Suitwalk": [
@@ -1836,6 +2928,27 @@
             "expected_attendees": "3500",
             "human_readable_location": "Netherlands",
             "machine_readable_location": "52.68659,4.77353"
+        },
+        {
+            "link": "https://why2025.org",
+            "start": "2025-08-08 00:00:00+02:00",
+            "end": "2025-08-13 00:00:00+02:00",
+            "human_readable_location": "Netherlands",
+            "machine_readable_location": "52.68659,4.77353"
+        },
+        {
+            "link": "https://why2025.org",
+            "start": "2025-08-08 00:00:00+02:00",
+            "end": "2025-08-13 00:00:00+02:00",
+            "human_readable_location": "Netherlands",
+            "machine_readable_location": "52.68659,4.77353"
+        },
+        {
+            "link": "https://why2025.org",
+            "start": "2025-08-08 00:00:00+02:00",
+            "end": "2025-08-13 00:00:00+02:00",
+            "human_readable_location": "Netherlands",
+            "machine_readable_location": "52.68659,4.77353"
         }
     ],
     "Fantastischer Aalen Termin": [
@@ -1858,6 +2971,48 @@
             "link": "https://hackwerk.fun/",
             "start": "2026-07-03",
             "end": "2026-07-06",
+            "human_readable_location": "Affalterried, Baden-Württemberg",
+            "machine_readable_location": "48.8547278,10.0904539"
+        },
+        {
+            "link": "https://hackwerk.fun/",
+            "start": "2024-07-26 00:00:00+02:00",
+            "end": "2024-07-29 00:00:00+02:00",
+            "human_readable_location": "Aalen, Baden-Württemberg",
+            "machine_readable_location": "48.85440,10.09088"
+        },
+        {
+            "link": "https://hackwerk.fun/",
+            "start": "2026-07-03 00:00:00+02:00",
+            "end": "2026-07-06 00:00:00+02:00",
+            "human_readable_location": "Affalterried, Baden-Württemberg",
+            "machine_readable_location": "48.8547278,10.0904539"
+        },
+        {
+            "link": "https://hackwerk.fun/",
+            "start": "2024-07-26 00:00:00+02:00",
+            "end": "2024-07-29 00:00:00+02:00",
+            "human_readable_location": "Aalen, Baden-Württemberg",
+            "machine_readable_location": "48.85440,10.09088"
+        },
+        {
+            "link": "https://hackwerk.fun/",
+            "start": "2026-07-03 00:00:00+02:00",
+            "end": "2026-07-06 00:00:00+02:00",
+            "human_readable_location": "Affalterried, Baden-Württemberg",
+            "machine_readable_location": "48.8547278,10.0904539"
+        },
+        {
+            "link": "https://hackwerk.fun/",
+            "start": "2024-07-26 00:00:00+02:00",
+            "end": "2024-07-29 00:00:00+02:00",
+            "human_readable_location": "Aalen, Baden-Württemberg",
+            "machine_readable_location": "48.85440,10.09088"
+        },
+        {
+            "link": "https://hackwerk.fun/",
+            "start": "2026-07-03 00:00:00+02:00",
+            "end": "2026-07-06 00:00:00+02:00",
             "human_readable_location": "Affalterried, Baden-Württemberg",
             "machine_readable_location": "48.8547278,10.0904539"
         }
@@ -1893,6 +3048,27 @@
             "human_readable_location": "Dudelange, Luxembourg",
             "machine_readable_location": "49.47829,6.07853",
             "ticket_price": "69 €"
+        },
+        {
+            "link": "https://blog.haxogreen.lu/",
+            "start": "2024-07-24 00:00:00+02:00",
+            "end": "2024-07-28 00:00:00+02:00",
+            "human_readable_location": "Dudelange, Luxembourg",
+            "machine_readable_location": "49.47829,6.07853"
+        },
+        {
+            "link": "https://blog.haxogreen.lu/",
+            "start": "2024-07-24 00:00:00+02:00",
+            "end": "2024-07-28 00:00:00+02:00",
+            "human_readable_location": "Dudelange, Luxembourg",
+            "machine_readable_location": "49.47829,6.07853"
+        },
+        {
+            "link": "https://blog.haxogreen.lu/",
+            "start": "2024-07-24 00:00:00+02:00",
+            "end": "2024-07-28 00:00:00+02:00",
+            "human_readable_location": "Dudelange, Luxembourg",
+            "machine_readable_location": "49.47829,6.07853"
         }
     ],
     "Furizon": [
@@ -2018,6 +3194,48 @@
             "link": "https://dhcp.cfhn.it/",
             "start": "2026-10-30",
             "end": "2026-11-02",
+            "human_readable_location": "Heilbronn, Baden-Württemberg",
+            "machine_readable_location": "49.12174,9.21261"
+        },
+        {
+            "link": "https://dhcp.cfhn.it/",
+            "start": "2024-10-31 00:00:00+01:00",
+            "end": "2024-11-04 00:00:00+01:00",
+            "human_readable_location": "Heilbronn, Baden-Württemberg",
+            "machine_readable_location": "49.12174,9.21261"
+        },
+        {
+            "link": "https://dhcp.cfhn.it/",
+            "start": "2026-10-30 00:00:00+01:00",
+            "end": "2026-11-02 00:00:00+01:00",
+            "human_readable_location": "Heilbronn, Baden-Württemberg",
+            "machine_readable_location": "49.12174,9.21261"
+        },
+        {
+            "link": "https://dhcp.cfhn.it/",
+            "start": "2024-10-31 00:00:00+01:00",
+            "end": "2024-11-04 00:00:00+01:00",
+            "human_readable_location": "Heilbronn, Baden-Württemberg",
+            "machine_readable_location": "49.12174,9.21261"
+        },
+        {
+            "link": "https://dhcp.cfhn.it/",
+            "start": "2026-10-30 00:00:00+01:00",
+            "end": "2026-11-02 00:00:00+01:00",
+            "human_readable_location": "Heilbronn, Baden-Württemberg",
+            "machine_readable_location": "49.12174,9.21261"
+        },
+        {
+            "link": "https://dhcp.cfhn.it/",
+            "start": "2024-10-31 00:00:00+01:00",
+            "end": "2024-11-04 00:00:00+01:00",
+            "human_readable_location": "Heilbronn, Baden-Württemberg",
+            "machine_readable_location": "49.12174,9.21261"
+        },
+        {
+            "link": "https://dhcp.cfhn.it/",
+            "start": "2026-10-30 00:00:00+01:00",
+            "end": "2026-11-02 00:00:00+01:00",
             "human_readable_location": "Heilbronn, Baden-Württemberg",
             "machine_readable_location": "49.12174,9.21261"
         }
@@ -2294,6 +3512,69 @@
             "end": "2026-03-08",
             "human_readable_location": "Wülfrath, North Rhine-Westphalia",
             "machine_readable_location": "51.28250,7.03072"
+        },
+        {
+            "link": "https://hackimpott.de/",
+            "start": "2024-02-23 00:00:00+01:00",
+            "end": "2024-02-26 00:00:00+01:00",
+            "human_readable_location": "Wülfrath, North Rhine-Westphalia",
+            "machine_readable_location": "51.28250,7.03072"
+        },
+        {
+            "link": "https://hackimpott.de/",
+            "start": "2025-02-28 00:00:00+01:00",
+            "end": "2025-03-03 00:00:00+01:00",
+            "human_readable_location": "Wülfrath, North Rhine-Westphalia",
+            "machine_readable_location": "51.28250,7.03072"
+        },
+        {
+            "link": "https://hackimpott.de/",
+            "start": "2026-03-06 00:00:00+01:00",
+            "end": "2026-03-09 00:00:00+01:00",
+            "human_readable_location": "Wülfrath, North Rhine-Westphalia",
+            "machine_readable_location": "51.28250,7.03072"
+        },
+        {
+            "link": "https://hackimpott.de/",
+            "start": "2024-02-23 00:00:00+01:00",
+            "end": "2024-02-26 00:00:00+01:00",
+            "human_readable_location": "Wülfrath, North Rhine-Westphalia",
+            "machine_readable_location": "51.28250,7.03072"
+        },
+        {
+            "link": "https://hackimpott.de/",
+            "start": "2025-02-28 00:00:00+01:00",
+            "end": "2025-03-03 00:00:00+01:00",
+            "human_readable_location": "Wülfrath, North Rhine-Westphalia",
+            "machine_readable_location": "51.28250,7.03072"
+        },
+        {
+            "link": "https://hackimpott.de/",
+            "start": "2026-03-06 00:00:00+01:00",
+            "end": "2026-03-09 00:00:00+01:00",
+            "human_readable_location": "Wülfrath, North Rhine-Westphalia",
+            "machine_readable_location": "51.28250,7.03072"
+        },
+        {
+            "link": "https://hackimpott.de/",
+            "start": "2024-02-23 00:00:00+01:00",
+            "end": "2024-02-26 00:00:00+01:00",
+            "human_readable_location": "Wülfrath, North Rhine-Westphalia",
+            "machine_readable_location": "51.28250,7.03072"
+        },
+        {
+            "link": "https://hackimpott.de/",
+            "start": "2025-02-28 00:00:00+01:00",
+            "end": "2025-03-03 00:00:00+01:00",
+            "human_readable_location": "Wülfrath, North Rhine-Westphalia",
+            "machine_readable_location": "51.28250,7.03072"
+        },
+        {
+            "link": "https://hackimpott.de/",
+            "start": "2026-03-06 00:00:00+01:00",
+            "end": "2026-03-09 00:00:00+01:00",
+            "human_readable_location": "Wülfrath, North Rhine-Westphalia",
+            "machine_readable_location": "51.28250,7.03072"
         }
     ],
     "Neu-Eröffnung bytewerk": [
@@ -2303,6 +3584,27 @@
             "frequency": "Irregular",
             "start": "2024-03-09",
             "end": "2024-03-10",
+            "human_readable_location": "Ingolstadt, Bavaria",
+            "machine_readable_location": "48.76679,11.42594"
+        },
+        {
+            "link": "https://www.bytewerk.org/",
+            "start": "2024-03-09 00:00:00+01:00",
+            "end": "2024-03-10 00:00:00+01:00",
+            "human_readable_location": "Ingolstadt, Bavaria",
+            "machine_readable_location": "48.76679,11.42594"
+        },
+        {
+            "link": "https://www.bytewerk.org/",
+            "start": "2024-03-09 00:00:00+01:00",
+            "end": "2024-03-10 00:00:00+01:00",
+            "human_readable_location": "Ingolstadt, Bavaria",
+            "machine_readable_location": "48.76679,11.42594"
+        },
+        {
+            "link": "https://www.bytewerk.org/",
+            "start": "2024-03-09 00:00:00+01:00",
+            "end": "2024-03-10 00:00:00+01:00",
             "human_readable_location": "Ingolstadt, Bavaria",
             "machine_readable_location": "48.76679,11.42594"
         }
@@ -2316,6 +3618,27 @@
             "end": "2024-04-21",
             "human_readable_location": "Düsseldorf, North Rhine-Westphalia",
             "machine_readable_location": "51.21254,6.79962"
+        },
+        {
+            "link": "https://chaosdorf.de/2024/04/23-jahre-chaosdorf/",
+            "start": "2024-04-20 00:00:00+02:00",
+            "end": "2024-04-21 00:00:00+02:00",
+            "human_readable_location": "Düsseldorf, North Rhine-Westphalia",
+            "machine_readable_location": "51.21254,6.79962"
+        },
+        {
+            "link": "https://chaosdorf.de/2024/04/23-jahre-chaosdorf/",
+            "start": "2024-04-20 00:00:00+02:00",
+            "end": "2024-04-21 00:00:00+02:00",
+            "human_readable_location": "Düsseldorf, North Rhine-Westphalia",
+            "machine_readable_location": "51.21254,6.79962"
+        },
+        {
+            "link": "https://chaosdorf.de/2024/04/23-jahre-chaosdorf/",
+            "start": "2024-04-20 00:00:00+02:00",
+            "end": "2024-04-21 00:00:00+02:00",
+            "human_readable_location": "Düsseldorf, North Rhine-Westphalia",
+            "machine_readable_location": "51.21254,6.79962"
         }
     ],
     "DIWO Week": [
@@ -2325,6 +3648,27 @@
             "frequency": "Yearly",
             "start": "2024-05-06",
             "end": "2024-05-12",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.07776,13.706732"
+        },
+        {
+            "link": "https://www.metaknoten.net/veranstaltungen/diwo-week-2024",
+            "start": "2024-05-06 00:00:00+02:00",
+            "end": "2024-05-12 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.07776,13.706732"
+        },
+        {
+            "link": "https://www.metaknoten.net/veranstaltungen/diwo-week-2024",
+            "start": "2024-05-06 00:00:00+02:00",
+            "end": "2024-05-12 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.07776,13.706732"
+        },
+        {
+            "link": "https://www.metaknoten.net/veranstaltungen/diwo-week-2024",
+            "start": "2024-05-06 00:00:00+02:00",
+            "end": "2024-05-12 00:00:00+02:00",
             "human_readable_location": "Dresden, Saxony",
             "machine_readable_location": "51.07776,13.706732"
         }
@@ -2338,6 +3682,27 @@
             "end": "2024-05-13",
             "human_readable_location": "Münster, North Rhine-Westphalia",
             "machine_readable_location": "51.94437,7.63896"
+        },
+        {
+            "link": "https://kamphack.de/",
+            "start": "2024-05-10 00:00:00+02:00",
+            "end": "2024-05-13 00:00:00+02:00",
+            "human_readable_location": "Münster, North Rhine-Westphalia",
+            "machine_readable_location": "51.94437,7.63896"
+        },
+        {
+            "link": "https://kamphack.de/",
+            "start": "2024-05-10 00:00:00+02:00",
+            "end": "2024-05-13 00:00:00+02:00",
+            "human_readable_location": "Münster, North Rhine-Westphalia",
+            "machine_readable_location": "51.94437,7.63896"
+        },
+        {
+            "link": "https://kamphack.de/",
+            "start": "2024-05-10 00:00:00+02:00",
+            "end": "2024-05-13 00:00:00+02:00",
+            "human_readable_location": "Münster, North Rhine-Westphalia",
+            "machine_readable_location": "51.94437,7.63896"
         }
     ],
     "Chaotikum Sommerfest": [
@@ -2347,6 +3712,27 @@
             "frequency": "Yearly",
             "start": "2024-05-11",
             "end": "2024-05-12",
+            "human_readable_location": "Lübeck, Schleswig-Holstein",
+            "machine_readable_location": "53.86883,10.67139"
+        },
+        {
+            "link": "https://chaotikum.org/blog/2024/03/25/maifest/",
+            "start": "2024-05-11 00:00:00+02:00",
+            "end": "2024-05-12 00:00:00+02:00",
+            "human_readable_location": "Lübeck, Schleswig-Holstein",
+            "machine_readable_location": "53.86883,10.67139"
+        },
+        {
+            "link": "https://chaotikum.org/blog/2024/03/25/maifest/",
+            "start": "2024-05-11 00:00:00+02:00",
+            "end": "2024-05-12 00:00:00+02:00",
+            "human_readable_location": "Lübeck, Schleswig-Holstein",
+            "machine_readable_location": "53.86883,10.67139"
+        },
+        {
+            "link": "https://chaotikum.org/blog/2024/03/25/maifest/",
+            "start": "2024-05-11 00:00:00+02:00",
+            "end": "2024-05-12 00:00:00+02:00",
             "human_readable_location": "Lübeck, Schleswig-Holstein",
             "machine_readable_location": "53.86883,10.67139"
         }
@@ -2368,6 +3754,27 @@
         {
             "start": "2026-06-25",
             "end": "2026-06-26"
+        },
+        {
+            "link": "https://www.pgday.ch/",
+            "start": "2024-06-27 00:00:00+02:00",
+            "end": "2024-06-29 00:00:00+02:00",
+            "human_readable_location": "Rapperswil, Switzerland",
+            "machine_readable_location": "47.22392,8.81725"
+        },
+        {
+            "link": "https://www.pgday.ch/",
+            "start": "2024-06-27 00:00:00+02:00",
+            "end": "2024-06-29 00:00:00+02:00",
+            "human_readable_location": "Rapperswil, Switzerland",
+            "machine_readable_location": "47.22392,8.81725"
+        },
+        {
+            "link": "https://www.pgday.ch/",
+            "start": "2024-06-27 00:00:00+02:00",
+            "end": "2024-06-29 00:00:00+02:00",
+            "human_readable_location": "Rapperswil, Switzerland",
+            "machine_readable_location": "47.22392,8.81725"
         }
     ],
     "fedicamp": [
@@ -2383,6 +3790,27 @@
         {
             "start": "2026-08-04",
             "end": "2026-08-09"
+        },
+        {
+            "link": "https://fedi.camp/",
+            "start": "2024-07-16 00:00:00+02:00",
+            "end": "2024-07-22 00:00:00+02:00",
+            "human_readable_location": "Lower Saxony",
+            "machine_readable_location": "53.03014,11.30785"
+        },
+        {
+            "link": "https://fedi.camp/",
+            "start": "2024-07-16 00:00:00+02:00",
+            "end": "2024-07-22 00:00:00+02:00",
+            "human_readable_location": "Lower Saxony",
+            "machine_readable_location": "53.03014,11.30785"
+        },
+        {
+            "link": "https://fedi.camp/",
+            "start": "2024-07-16 00:00:00+02:00",
+            "end": "2024-07-22 00:00:00+02:00",
+            "human_readable_location": "Lower Saxony",
+            "machine_readable_location": "53.03014,11.30785"
         }
     ],
     "Hackover": [
@@ -2408,6 +3836,69 @@
             "end": "2026-07-20",
             "human_readable_location": "Hanover, Lower Saxony",
             "machine_readable_location": "52.38809,9.71803"
+        },
+        {
+            "link": "https://hackover24.de/",
+            "start": "2024-08-02 00:00:00+02:00",
+            "end": "2024-08-05 00:00:00+02:00",
+            "human_readable_location": "Hanover, Lower Saxony",
+            "machine_readable_location": "52.38809,9.71803"
+        },
+        {
+            "link": "https://hackover.de",
+            "start": "2025-07-04 00:00:00+02:00",
+            "end": "2025-07-07 00:00:00+02:00",
+            "human_readable_location": "Hanover, Lower Saxony",
+            "machine_readable_location": "52.38809,9.71803"
+        },
+        {
+            "link": "https://hackover.de",
+            "start": "2026-07-16 00:00:00+02:00",
+            "end": "2026-07-20 00:00:00+02:00",
+            "human_readable_location": "Hanover, Lower Saxony",
+            "machine_readable_location": "52.38809,9.71803"
+        },
+        {
+            "link": "https://hackover24.de/",
+            "start": "2024-08-02 00:00:00+02:00",
+            "end": "2024-08-05 00:00:00+02:00",
+            "human_readable_location": "Hanover, Lower Saxony",
+            "machine_readable_location": "52.38809,9.71803"
+        },
+        {
+            "link": "https://hackover.de",
+            "start": "2025-07-04 00:00:00+02:00",
+            "end": "2025-07-07 00:00:00+02:00",
+            "human_readable_location": "Hanover, Lower Saxony",
+            "machine_readable_location": "52.38809,9.71803"
+        },
+        {
+            "link": "https://hackover.de",
+            "start": "2026-07-16 00:00:00+02:00",
+            "end": "2026-07-20 00:00:00+02:00",
+            "human_readable_location": "Hanover, Lower Saxony",
+            "machine_readable_location": "52.38809,9.71803"
+        },
+        {
+            "link": "https://hackover24.de/",
+            "start": "2024-08-02 00:00:00+02:00",
+            "end": "2024-08-05 00:00:00+02:00",
+            "human_readable_location": "Hanover, Lower Saxony",
+            "machine_readable_location": "52.38809,9.71803"
+        },
+        {
+            "link": "https://hackover.de",
+            "start": "2025-07-04 00:00:00+02:00",
+            "end": "2025-07-07 00:00:00+02:00",
+            "human_readable_location": "Hanover, Lower Saxony",
+            "machine_readable_location": "52.38809,9.71803"
+        },
+        {
+            "link": "https://hackover.de",
+            "start": "2026-07-16 00:00:00+02:00",
+            "end": "2026-07-20 00:00:00+02:00",
+            "human_readable_location": "Hanover, Lower Saxony",
+            "machine_readable_location": "52.38809,9.71803"
         }
     ],
     "Vintage Computer Festival Europe": [
@@ -2427,6 +3918,27 @@
         {
             "start": "2026-05-01",
             "end": "2026-05-02"
+        },
+        {
+            "link": "https://www.vcfe.org/D/",
+            "start": "2024-09-07 00:00:00+02:00",
+            "end": "2024-09-09 00:00:00+02:00",
+            "human_readable_location": "Munich, Bavaria",
+            "machine_readable_location": "48.13226,11.62732"
+        },
+        {
+            "link": "https://www.vcfe.org/D/",
+            "start": "2024-09-07 00:00:00+02:00",
+            "end": "2024-09-09 00:00:00+02:00",
+            "human_readable_location": "Munich, Bavaria",
+            "machine_readable_location": "48.13226,11.62732"
+        },
+        {
+            "link": "https://www.vcfe.org/D/",
+            "start": "2024-09-07 00:00:00+02:00",
+            "end": "2024-09-09 00:00:00+02:00",
+            "human_readable_location": "Munich, Bavaria",
+            "machine_readable_location": "48.13226,11.62732"
         }
     ],
     "Circuit Control": [
@@ -2446,6 +3958,27 @@
         {
             "start": "2026-09-07",
             "end": "2026-09-12"
+        },
+        {
+            "link": "https://www.metaknoten.net/veranstaltungen/circuit-control-festival-2024",
+            "start": "2024-09-09 00:00:00+02:00",
+            "end": "2024-09-15 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.08153,13.73039"
+        },
+        {
+            "link": "https://www.metaknoten.net/veranstaltungen/circuit-control-festival-2024",
+            "start": "2024-09-09 00:00:00+02:00",
+            "end": "2024-09-15 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.08153,13.73039"
+        },
+        {
+            "link": "https://www.metaknoten.net/veranstaltungen/circuit-control-festival-2024",
+            "start": "2024-09-09 00:00:00+02:00",
+            "end": "2024-09-15 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.08153,13.73039"
         }
     ],
     "BalCCon": [
@@ -2468,6 +4001,48 @@
         {
             "start": "2026-09-18",
             "end": "2026-09-20"
+        },
+        {
+            "link": "https://www.balccon.org",
+            "start": "2024-09-20 00:00:00+02:00",
+            "end": "2024-09-23 00:00:00+02:00",
+            "human_readable_location": "Serbia",
+            "machine_readable_location": "45.25789,19.82333"
+        },
+        {
+            "link": "https://2k25.balccon.org/",
+            "start": "2025-09-19 00:00:00+02:00",
+            "end": "2025-09-22 00:00:00+02:00",
+            "human_readable_location": "Град Нови Сад, Војводина",
+            "machine_readable_location": "45.2561432,19.8240021"
+        },
+        {
+            "link": "https://www.balccon.org",
+            "start": "2024-09-20 00:00:00+02:00",
+            "end": "2024-09-23 00:00:00+02:00",
+            "human_readable_location": "Serbia",
+            "machine_readable_location": "45.25789,19.82333"
+        },
+        {
+            "link": "https://2k25.balccon.org/",
+            "start": "2025-09-19 00:00:00+02:00",
+            "end": "2025-09-22 00:00:00+02:00",
+            "human_readable_location": "Град Нови Сад, Војводина",
+            "machine_readable_location": "45.2561432,19.8240021"
+        },
+        {
+            "link": "https://www.balccon.org",
+            "start": "2024-09-20 00:00:00+02:00",
+            "end": "2024-09-23 00:00:00+02:00",
+            "human_readable_location": "Serbia",
+            "machine_readable_location": "45.25789,19.82333"
+        },
+        {
+            "link": "https://2k25.balccon.org/",
+            "start": "2025-09-19 00:00:00+02:00",
+            "end": "2025-09-22 00:00:00+02:00",
+            "human_readable_location": "Град Нови Сад, Војводина",
+            "machine_readable_location": "45.2561432,19.8240021"
         }
     ],
     "BigBrotherAwards": [
@@ -2493,6 +4068,69 @@
             "end": "2026-09-26",
             "human_readable_location": "Bielefeld, North Rhine-Westphalia",
             "machine_readable_location": "52.022009,8.54367"
+        },
+        {
+            "link": "https://bigbrotherawards.de/",
+            "start": "2024-10-11 00:00:00+02:00",
+            "end": "2024-10-12 00:00:00+02:00",
+            "human_readable_location": "Bielefeld, North Rhine-Westphalia",
+            "machine_readable_location": "52.022009,8.54367"
+        },
+        {
+            "link": "https://bigbrotherawards.de/",
+            "start": "2025-10-10 00:00:00+02:00",
+            "end": "2025-10-11 00:00:00+02:00",
+            "human_readable_location": "Bielefeld, North Rhine-Westphalia",
+            "machine_readable_location": "52.022009,8.54367"
+        },
+        {
+            "link": "https://bigbrotherawards.de/",
+            "start": "2026-09-25 00:00:00+02:00",
+            "end": "2026-09-26 00:00:00+02:00",
+            "human_readable_location": "Bielefeld, North Rhine-Westphalia",
+            "machine_readable_location": "52.022009,8.54367"
+        },
+        {
+            "link": "https://bigbrotherawards.de/",
+            "start": "2024-10-11 00:00:00+02:00",
+            "end": "2024-10-12 00:00:00+02:00",
+            "human_readable_location": "Bielefeld, North Rhine-Westphalia",
+            "machine_readable_location": "52.022009,8.54367"
+        },
+        {
+            "link": "https://bigbrotherawards.de/",
+            "start": "2025-10-10 00:00:00+02:00",
+            "end": "2025-10-11 00:00:00+02:00",
+            "human_readable_location": "Bielefeld, North Rhine-Westphalia",
+            "machine_readable_location": "52.022009,8.54367"
+        },
+        {
+            "link": "https://bigbrotherawards.de/",
+            "start": "2026-09-25 00:00:00+02:00",
+            "end": "2026-09-26 00:00:00+02:00",
+            "human_readable_location": "Bielefeld, North Rhine-Westphalia",
+            "machine_readable_location": "52.022009,8.54367"
+        },
+        {
+            "link": "https://bigbrotherawards.de/",
+            "start": "2024-10-11 00:00:00+02:00",
+            "end": "2024-10-12 00:00:00+02:00",
+            "human_readable_location": "Bielefeld, North Rhine-Westphalia",
+            "machine_readable_location": "52.022009,8.54367"
+        },
+        {
+            "link": "https://bigbrotherawards.de/",
+            "start": "2025-10-10 00:00:00+02:00",
+            "end": "2025-10-11 00:00:00+02:00",
+            "human_readable_location": "Bielefeld, North Rhine-Westphalia",
+            "machine_readable_location": "52.022009,8.54367"
+        },
+        {
+            "link": "https://bigbrotherawards.de/",
+            "start": "2026-09-25 00:00:00+02:00",
+            "end": "2026-09-26 00:00:00+02:00",
+            "human_readable_location": "Bielefeld, North Rhine-Westphalia",
+            "machine_readable_location": "52.022009,8.54367"
         }
     ],
     "Nights of open Knowledge": [
@@ -2515,6 +4153,48 @@
         {
             "start": "2026-11-20",
             "end": "2026-11-21"
+        },
+        {
+            "link": "https://2024.nook-luebeck.de/",
+            "start": "2024-11-08 00:00:00+01:00",
+            "end": "2024-11-10 00:00:00+01:00",
+            "human_readable_location": "Lübeck, Schleswig-Holstein",
+            "machine_readable_location": "53.83434,10.70017"
+        },
+        {
+            "link": "https://2025.nook-luebeck.de/",
+            "start": "2025-11-14 00:00:00+01:00",
+            "end": "2025-11-16 00:00:00+01:00",
+            "human_readable_location": "Lübeck, Schleswig-Holstein",
+            "machine_readable_location": "53.83434,10.70017"
+        },
+        {
+            "link": "https://2024.nook-luebeck.de/",
+            "start": "2024-11-08 00:00:00+01:00",
+            "end": "2024-11-10 00:00:00+01:00",
+            "human_readable_location": "Lübeck, Schleswig-Holstein",
+            "machine_readable_location": "53.83434,10.70017"
+        },
+        {
+            "link": "https://2025.nook-luebeck.de/",
+            "start": "2025-11-14 00:00:00+01:00",
+            "end": "2025-11-16 00:00:00+01:00",
+            "human_readable_location": "Lübeck, Schleswig-Holstein",
+            "machine_readable_location": "53.83434,10.70017"
+        },
+        {
+            "link": "https://2024.nook-luebeck.de/",
+            "start": "2024-11-08 00:00:00+01:00",
+            "end": "2024-11-10 00:00:00+01:00",
+            "human_readable_location": "Lübeck, Schleswig-Holstein",
+            "machine_readable_location": "53.83434,10.70017"
+        },
+        {
+            "link": "https://2025.nook-luebeck.de/",
+            "start": "2025-11-14 00:00:00+01:00",
+            "end": "2025-11-16 00:00:00+01:00",
+            "human_readable_location": "Lübeck, Schleswig-Holstein",
+            "machine_readable_location": "53.83434,10.70017"
         }
     ],
     "camp++": [
@@ -2534,6 +4214,27 @@
         {
             "start": "2026-08-06",
             "end": "2026-08-09"
+        },
+        {
+            "link": "https://camp.hsbp.org/2024/pp7e8/",
+            "start": "2024-08-08 00:00:00+02:00",
+            "end": "2024-08-12 00:00:00+02:00",
+            "human_readable_location": "Hungary",
+            "machine_readable_location": "47.66935,18.30581"
+        },
+        {
+            "link": "https://camp.hsbp.org/2024/pp7e8/",
+            "start": "2024-08-08 00:00:00+02:00",
+            "end": "2024-08-12 00:00:00+02:00",
+            "human_readable_location": "Hungary",
+            "machine_readable_location": "47.66935,18.30581"
+        },
+        {
+            "link": "https://camp.hsbp.org/2024/pp7e8/",
+            "start": "2024-08-08 00:00:00+02:00",
+            "end": "2024-08-12 00:00:00+02:00",
+            "human_readable_location": "Hungary",
+            "machine_readable_location": "47.66935,18.30581"
         }
     ],
     "Flashback Symposium": [
@@ -2543,6 +4244,27 @@
             "frequency": "Yearly",
             "start": "2024-06-14",
             "end": "2024-06-17",
+            "human_readable_location": "Plauen, Saxony",
+            "machine_readable_location": "50.54185,12.13548"
+        },
+        {
+            "link": "https://www.flashback-event.de/flashback-symposium-01/",
+            "start": "2024-06-14 00:00:00+02:00",
+            "end": "2024-06-17 00:00:00+02:00",
+            "human_readable_location": "Plauen, Saxony",
+            "machine_readable_location": "50.54185,12.13548"
+        },
+        {
+            "link": "https://www.flashback-event.de/flashback-symposium-01/",
+            "start": "2024-06-14 00:00:00+02:00",
+            "end": "2024-06-17 00:00:00+02:00",
+            "human_readable_location": "Plauen, Saxony",
+            "machine_readable_location": "50.54185,12.13548"
+        },
+        {
+            "link": "https://www.flashback-event.de/flashback-symposium-01/",
+            "start": "2024-06-14 00:00:00+02:00",
+            "end": "2024-06-17 00:00:00+02:00",
             "human_readable_location": "Plauen, Saxony",
             "machine_readable_location": "50.54185,12.13548"
         }
@@ -2563,6 +4285,48 @@
             "end": "2025-07-28",
             "human_readable_location": "Offenbach, Hesse",
             "machine_readable_location": "50.02291,9.02122"
+        },
+        {
+            "link": "https://ccc-ffm.de/seezeit-2024",
+            "start": "2024-08-30 00:00:00+02:00",
+            "end": "2024-09-02 00:00:00+02:00",
+            "human_readable_location": "Offenbach, Hesse",
+            "machine_readable_location": "50.02291,9.02122"
+        },
+        {
+            "link": "https://ccc-ffm.de/2025/05/24-27-07-seezeit-2025/",
+            "start": "2025-07-24 00:00:00+02:00",
+            "end": "2025-07-28 00:00:00+02:00",
+            "human_readable_location": "Mainflingen, Hessen",
+            "machine_readable_location": "50.0229525,9.0212989"
+        },
+        {
+            "link": "https://ccc-ffm.de/seezeit-2024",
+            "start": "2024-08-30 00:00:00+02:00",
+            "end": "2024-09-02 00:00:00+02:00",
+            "human_readable_location": "Offenbach, Hesse",
+            "machine_readable_location": "50.02291,9.02122"
+        },
+        {
+            "link": "https://ccc-ffm.de/2025/05/24-27-07-seezeit-2025/",
+            "start": "2025-07-24 00:00:00+02:00",
+            "end": "2025-07-28 00:00:00+02:00",
+            "human_readable_location": "Mainflingen, Hessen",
+            "machine_readable_location": "50.0229525,9.0212989"
+        },
+        {
+            "link": "https://ccc-ffm.de/seezeit-2024",
+            "start": "2024-08-30 00:00:00+02:00",
+            "end": "2024-09-02 00:00:00+02:00",
+            "human_readable_location": "Offenbach, Hesse",
+            "machine_readable_location": "50.02291,9.02122"
+        },
+        {
+            "link": "https://ccc-ffm.de/2025/05/24-27-07-seezeit-2025/",
+            "start": "2025-07-24 00:00:00+02:00",
+            "end": "2025-07-28 00:00:00+02:00",
+            "human_readable_location": "Mainflingen, Hessen",
+            "machine_readable_location": "50.0229525,9.0212989"
         }
     ],
     "Interfug": [
@@ -2592,6 +4356,69 @@
         {
             "start": "2026-10-10",
             "end": "2026-10-11"
+        },
+        {
+            "link": "https://interfug.de/",
+            "start": "2024-10-12 00:00:00+02:00",
+            "end": "2024-10-14 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://interfug.de/",
+            "start": "2025-10-11 00:00:00+02:00",
+            "end": "2025-10-13 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://interfug.de/",
+            "start": "2026-10-09 00:00:00+02:00",
+            "end": "2026-10-12 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://interfug.de/",
+            "start": "2024-10-12 00:00:00+02:00",
+            "end": "2024-10-14 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://interfug.de/",
+            "start": "2025-10-11 00:00:00+02:00",
+            "end": "2025-10-13 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://interfug.de/",
+            "start": "2026-10-09 00:00:00+02:00",
+            "end": "2026-10-12 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://interfug.de/",
+            "start": "2024-10-12 00:00:00+02:00",
+            "end": "2024-10-14 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://interfug.de/",
+            "start": "2025-10-11 00:00:00+02:00",
+            "end": "2025-10-13 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://interfug.de/",
+            "start": "2026-10-09 00:00:00+02:00",
+            "end": "2026-10-12 00:00:00+02:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
         }
     ],
     "Ulmer Furs auf dem Ulmer Volksfest": [
@@ -2624,6 +4451,48 @@
             "input_location": "Halle (Saale)",
             "start": "2026-09-23",
             "end": "2026-09-24",
+            "human_readable_location": "Halle (Saale), Sachsen-Anhalt",
+            "machine_readable_location": "51.4824354,11.9712985"
+        },
+        {
+            "link": "https://www.oshop-network.de/konferenz/",
+            "start": "2024-09-30 00:00:00+02:00",
+            "end": "2024-10-02 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.043959,13.74676"
+        },
+        {
+            "link": "https://www.oshop-network.de/konferenz-2026/",
+            "start": "2026-09-23 00:00:00+02:00",
+            "end": "2026-09-25 00:00:00+02:00",
+            "human_readable_location": "Halle (Saale), Sachsen-Anhalt",
+            "machine_readable_location": "51.4824354,11.9712985"
+        },
+        {
+            "link": "https://www.oshop-network.de/konferenz/",
+            "start": "2024-09-30 00:00:00+02:00",
+            "end": "2024-10-02 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.043959,13.74676"
+        },
+        {
+            "link": "https://www.oshop-network.de/konferenz-2026/",
+            "start": "2026-09-23 00:00:00+02:00",
+            "end": "2026-09-25 00:00:00+02:00",
+            "human_readable_location": "Halle (Saale), Sachsen-Anhalt",
+            "machine_readable_location": "51.4824354,11.9712985"
+        },
+        {
+            "link": "https://www.oshop-network.de/konferenz/",
+            "start": "2024-09-30 00:00:00+02:00",
+            "end": "2024-10-02 00:00:00+02:00",
+            "human_readable_location": "Dresden, Saxony",
+            "machine_readable_location": "51.043959,13.74676"
+        },
+        {
+            "link": "https://www.oshop-network.de/konferenz-2026/",
+            "start": "2026-09-23 00:00:00+02:00",
+            "end": "2026-09-25 00:00:00+02:00",
             "human_readable_location": "Halle (Saale), Sachsen-Anhalt",
             "machine_readable_location": "51.4824354,11.9712985"
         }
@@ -2659,6 +4528,69 @@
         {
             "start": "2026-05-15",
             "end": "2026-05-17"
+        },
+        {
+            "link": "https://tdf.cttue.de/",
+            "start": "2024-07-06 00:00:00+02:00",
+            "end": "2024-07-07 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.51620,9.06329"
+        },
+        {
+            "link": "https://tdf.cttue.de/",
+            "start": "2025-07-26 00:00:00+02:00",
+            "end": "2025-07-28 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.5162565,9.0633510"
+        },
+        {
+            "link": "https://tdf.cttue.de/",
+            "start": "2026-05-15 00:00:00+02:00",
+            "end": "2026-05-18 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.5162565,9.0633510"
+        },
+        {
+            "link": "https://tdf.cttue.de/",
+            "start": "2024-07-06 00:00:00+02:00",
+            "end": "2024-07-07 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.51620,9.06329"
+        },
+        {
+            "link": "https://tdf.cttue.de/",
+            "start": "2025-07-26 00:00:00+02:00",
+            "end": "2025-07-28 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.5162565,9.0633510"
+        },
+        {
+            "link": "https://tdf.cttue.de/",
+            "start": "2026-05-15 00:00:00+02:00",
+            "end": "2026-05-18 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.5162565,9.0633510"
+        },
+        {
+            "link": "https://tdf.cttue.de/",
+            "start": "2024-07-06 00:00:00+02:00",
+            "end": "2024-07-07 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.51620,9.06329"
+        },
+        {
+            "link": "https://tdf.cttue.de/",
+            "start": "2025-07-26 00:00:00+02:00",
+            "end": "2025-07-28 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.5162565,9.0633510"
+        },
+        {
+            "link": "https://tdf.cttue.de/",
+            "start": "2026-05-15 00:00:00+02:00",
+            "end": "2026-05-18 00:00:00+02:00",
+            "human_readable_location": "Tübingen, Baden-Württemberg",
+            "machine_readable_location": "48.5162565,9.0633510"
         }
     ],
     "UFurryA": [
@@ -2713,6 +4645,48 @@
         {
             "start": "2026-09-11",
             "end": "2026-09-13"
+        },
+        {
+            "link": "https://hotb.c3fl.de/de/",
+            "start": "2024-09-27 00:00:00+02:00",
+            "end": "2024-09-30 00:00:00+02:00",
+            "human_readable_location": "Flensburg, Schleswig-Holstein",
+            "machine_readable_location": "54.82344,9.49020"
+        },
+        {
+            "link": "https://hotb.c3fl.de/de/",
+            "start": "2026-09-11 00:00:00+02:00",
+            "end": "2026-09-14 00:00:00+02:00",
+            "human_readable_location": "Flensburg, Schleswig-Holstein",
+            "machine_readable_location": "54.8207239,9.4799744"
+        },
+        {
+            "link": "https://hotb.c3fl.de/de/",
+            "start": "2024-09-27 00:00:00+02:00",
+            "end": "2024-09-30 00:00:00+02:00",
+            "human_readable_location": "Flensburg, Schleswig-Holstein",
+            "machine_readable_location": "54.82344,9.49020"
+        },
+        {
+            "link": "https://hotb.c3fl.de/de/",
+            "start": "2026-09-11 00:00:00+02:00",
+            "end": "2026-09-14 00:00:00+02:00",
+            "human_readable_location": "Flensburg, Schleswig-Holstein",
+            "machine_readable_location": "54.8207239,9.4799744"
+        },
+        {
+            "link": "https://hotb.c3fl.de/de/",
+            "start": "2024-09-27 00:00:00+02:00",
+            "end": "2024-09-30 00:00:00+02:00",
+            "human_readable_location": "Flensburg, Schleswig-Holstein",
+            "machine_readable_location": "54.82344,9.49020"
+        },
+        {
+            "link": "https://hotb.c3fl.de/de/",
+            "start": "2026-09-11 00:00:00+02:00",
+            "end": "2026-09-14 00:00:00+02:00",
+            "human_readable_location": "Flensburg, Schleswig-Holstein",
+            "machine_readable_location": "54.8207239,9.4799744"
         }
     ],
     "Sachsen Furs Jahreswechsel": [
@@ -2739,6 +4713,27 @@
             "end": "2024-09-08",
             "human_readable_location": "Zittau, Saxony",
             "machine_readable_location": "50.89736,14.80423"
+        },
+        {
+            "link": "https://chaoskunstgefrickel.werkraum.space",
+            "start": "2024-09-07 00:00:00+02:00",
+            "end": "2024-09-08 00:00:00+02:00",
+            "human_readable_location": "Zittau, Saxony",
+            "machine_readable_location": "50.89736,14.80423"
+        },
+        {
+            "link": "https://chaoskunstgefrickel.werkraum.space",
+            "start": "2024-09-07 00:00:00+02:00",
+            "end": "2024-09-08 00:00:00+02:00",
+            "human_readable_location": "Zittau, Saxony",
+            "machine_readable_location": "50.89736,14.80423"
+        },
+        {
+            "link": "https://chaoskunstgefrickel.werkraum.space",
+            "start": "2024-09-07 00:00:00+02:00",
+            "end": "2024-09-08 00:00:00+02:00",
+            "human_readable_location": "Zittau, Saxony",
+            "machine_readable_location": "50.89736,14.80423"
         }
     ],
     "RGB2R": [
@@ -2762,6 +4757,27 @@
         {
             "start": "2026-10-30",
             "end": "2026-11-01"
+        },
+        {
+            "link": "https://www.rgb2r.de/",
+            "start": "2024-10-31 00:00:00+01:00",
+            "end": "2024-11-04 00:00:00+01:00",
+            "human_readable_location": "Heidelberg, Baden-Württemberg",
+            "machine_readable_location": "49.41551,8.74342"
+        },
+        {
+            "link": "https://www.rgb2r.de/",
+            "start": "2024-10-31 00:00:00+01:00",
+            "end": "2024-11-04 00:00:00+01:00",
+            "human_readable_location": "Heidelberg, Baden-Württemberg",
+            "machine_readable_location": "49.41551,8.74342"
+        },
+        {
+            "link": "https://www.rgb2r.de/",
+            "start": "2024-10-31 00:00:00+01:00",
+            "end": "2024-11-04 00:00:00+01:00",
+            "human_readable_location": "Heidelberg, Baden-Württemberg",
+            "machine_readable_location": "49.41551,8.74342"
         }
     ],
     "Esslinger Suitwalk": [
@@ -2823,6 +4839,27 @@
             "machine_readable_location": "52.51613,13.40907",
             "frequency": "Irregular",
             "genre": "Chaos-Event"
+        },
+        {
+            "link": "https://netzpolitik.org/bildet-netze/",
+            "start": "2024-09-13 00:00:00+02:00",
+            "end": "2024-09-14 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.51613,13.40907"
+        },
+        {
+            "link": "https://netzpolitik.org/bildet-netze/",
+            "start": "2024-09-13 00:00:00+02:00",
+            "end": "2024-09-14 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.51613,13.40907"
+        },
+        {
+            "link": "https://netzpolitik.org/bildet-netze/",
+            "start": "2024-09-13 00:00:00+02:00",
+            "end": "2024-09-14 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.51613,13.40907"
         }
     ],
     "Vintage Computing Festival Berlin": [
@@ -2834,6 +4871,27 @@
             "machine_readable_location": "52.45692,13.52643",
             "frequency": "Yearly",
             "genre": "IT-Event"
+        },
+        {
+            "link": "https://vcfb.de/2024/",
+            "start": "2024-10-19 00:00:00+02:00",
+            "end": "2024-10-21 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.51613,13.40907"
+        },
+        {
+            "link": "https://vcfb.de/2024/",
+            "start": "2024-10-19 00:00:00+02:00",
+            "end": "2024-10-21 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.51613,13.40907"
+        },
+        {
+            "link": "https://vcfb.de/2024/",
+            "start": "2024-10-19 00:00:00+02:00",
+            "end": "2024-10-21 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.51613,13.40907"
         }
     ],
     "Hackumenta": [
@@ -2849,6 +4907,27 @@
         {
             "start": "2026-10-24",
             "end": "2026-10-25"
+        },
+        {
+            "link": "https://2024.hackumenta.de/",
+            "start": "2024-10-25 00:00:00+02:00",
+            "end": "2024-10-27 00:00:00+02:00",
+            "human_readable_location": "Kassel, Hesse",
+            "machine_readable_location": "51.32088,9.49504"
+        },
+        {
+            "link": "https://2024.hackumenta.de/",
+            "start": "2024-10-25 00:00:00+02:00",
+            "end": "2024-10-27 00:00:00+02:00",
+            "human_readable_location": "Kassel, Hesse",
+            "machine_readable_location": "51.32088,9.49504"
+        },
+        {
+            "link": "https://2024.hackumenta.de/",
+            "start": "2024-10-25 00:00:00+02:00",
+            "end": "2024-10-27 00:00:00+02:00",
+            "human_readable_location": "Kassel, Hesse",
+            "machine_readable_location": "51.32088,9.49504"
         }
     ],
     "RhönDance": [
@@ -2871,6 +4950,27 @@
             "machine_readable_location": "50.95056,6.91290",
             "frequency": "Yearly",
             "genre": "Misc."
+        },
+        {
+            "link": "https://sonoj.org/2024/",
+            "start": "2024-10-19 00:00:00+02:00",
+            "end": "2024-10-21 00:00:00+02:00",
+            "human_readable_location": "Cologne, North Rhine-Westphalia",
+            "machine_readable_location": "50.95056,6.91290"
+        },
+        {
+            "link": "https://sonoj.org/2024/",
+            "start": "2024-10-19 00:00:00+02:00",
+            "end": "2024-10-21 00:00:00+02:00",
+            "human_readable_location": "Cologne, North Rhine-Westphalia",
+            "machine_readable_location": "50.95056,6.91290"
+        },
+        {
+            "link": "https://sonoj.org/2024/",
+            "start": "2024-10-19 00:00:00+02:00",
+            "end": "2024-10-21 00:00:00+02:00",
+            "human_readable_location": "Cologne, North Rhine-Westphalia",
+            "machine_readable_location": "50.95056,6.91290"
         }
     ],
     "Südstaatenfurs Lasertag": [
@@ -2893,6 +4993,27 @@
             "machine_readable_location": "51.21254,6.79962",
             "frequency": "Irregular",
             "genre": "Chaos-Event"
+        },
+        {
+            "link": "https://hackoween.de/",
+            "start": "2024-10-31 00:00:00+01:00",
+            "end": "2024-11-04 00:00:00+01:00",
+            "human_readable_location": "Düsseldorf, North Rhine-Westphalia",
+            "machine_readable_location": "51.21254,6.79962"
+        },
+        {
+            "link": "https://hackoween.de/",
+            "start": "2024-10-31 00:00:00+01:00",
+            "end": "2024-11-04 00:00:00+01:00",
+            "human_readable_location": "Düsseldorf, North Rhine-Westphalia",
+            "machine_readable_location": "51.21254,6.79962"
+        },
+        {
+            "link": "https://hackoween.de/",
+            "start": "2024-10-31 00:00:00+01:00",
+            "end": "2024-11-04 00:00:00+01:00",
+            "human_readable_location": "Düsseldorf, North Rhine-Westphalia",
+            "machine_readable_location": "51.21254,6.79962"
         }
     ],
     "Labortage": [
@@ -2912,6 +5033,27 @@
         {
             "start": "2026-11-13",
             "end": "2026-11-15"
+        },
+        {
+            "link": "https://wiki.das-labor.org/w/Labortage_2024",
+            "start": "2024-11-15 00:00:00+01:00",
+            "end": "2024-11-18 00:00:00+01:00",
+            "human_readable_location": "Bochum, North Rhine-Westphalia",
+            "machine_readable_location": "51.48094,7.20860"
+        },
+        {
+            "link": "https://wiki.das-labor.org/w/Labortage_2024",
+            "start": "2024-11-15 00:00:00+01:00",
+            "end": "2024-11-18 00:00:00+01:00",
+            "human_readable_location": "Bochum, North Rhine-Westphalia",
+            "machine_readable_location": "51.48094,7.20860"
+        },
+        {
+            "link": "https://wiki.das-labor.org/w/Labortage_2024",
+            "start": "2024-11-15 00:00:00+01:00",
+            "end": "2024-11-18 00:00:00+01:00",
+            "human_readable_location": "Bochum, North Rhine-Westphalia",
+            "machine_readable_location": "51.48094,7.20860"
         }
     ],
     "Tag des offenen Hackspace": [
@@ -2944,6 +5086,90 @@
             "start": "2027-03-27",
             "end": "2027-03-28",
             "human_readable_location": "In teilnehmenden Spaces"
+        },
+        {
+            "link": "",
+            "start": "2024-03-02 00:00:00+01:00",
+            "end": "2024-03-03 00:00:00+01:00"
+        },
+        {
+            "link": "https://wiki.hackerspaces.org/Open_Hackspace_Day_2024",
+            "start": "2024-03-30 00:00:00+01:00",
+            "end": "2024-03-31 00:00:00+01:00"
+        },
+        {
+            "link": "https://www.ccc.de/regional",
+            "start": "2025-03-29 00:00:00+01:00",
+            "end": "2025-03-30 00:00:00+01:00",
+            "human_readable_location": "In teilnehmenden Spaces"
+        },
+        {
+            "link": "https://events.ccc.de/2026/02/28/tag-des-offenen-hackspace-2026/",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-29 00:00:00+01:00",
+            "human_readable_location": "In teilnehmenden Spaces"
+        },
+        {
+            "link": "https://md.ccc-mannheim.de/tdoh-spaces27",
+            "start": "2027-03-27 00:00:00+01:00",
+            "end": "2027-03-28 00:00:00+01:00",
+            "human_readable_location": "In teilnehmenden Spaces"
+        },
+        {
+            "link": "",
+            "start": "2024-03-02 00:00:00+01:00",
+            "end": "2024-03-03 00:00:00+01:00"
+        },
+        {
+            "link": "https://wiki.hackerspaces.org/Open_Hackspace_Day_2024",
+            "start": "2024-03-30 00:00:00+01:00",
+            "end": "2024-03-31 00:00:00+01:00"
+        },
+        {
+            "link": "https://www.ccc.de/regional",
+            "start": "2025-03-29 00:00:00+01:00",
+            "end": "2025-03-30 00:00:00+01:00",
+            "human_readable_location": "In teilnehmenden Spaces"
+        },
+        {
+            "link": "https://events.ccc.de/2026/02/28/tag-des-offenen-hackspace-2026/",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-29 00:00:00+01:00",
+            "human_readable_location": "In teilnehmenden Spaces"
+        },
+        {
+            "link": "https://md.ccc-mannheim.de/tdoh-spaces27",
+            "start": "2027-03-27 00:00:00+01:00",
+            "end": "2027-03-28 00:00:00+01:00",
+            "human_readable_location": "In teilnehmenden Spaces"
+        },
+        {
+            "link": "",
+            "start": "2024-03-02 00:00:00+01:00",
+            "end": "2024-03-03 00:00:00+01:00"
+        },
+        {
+            "link": "https://wiki.hackerspaces.org/Open_Hackspace_Day_2024",
+            "start": "2024-03-30 00:00:00+01:00",
+            "end": "2024-03-31 00:00:00+01:00"
+        },
+        {
+            "link": "https://www.ccc.de/regional",
+            "start": "2025-03-29 00:00:00+01:00",
+            "end": "2025-03-30 00:00:00+01:00",
+            "human_readable_location": "In teilnehmenden Spaces"
+        },
+        {
+            "link": "https://events.ccc.de/2026/02/28/tag-des-offenen-hackspace-2026/",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-29 00:00:00+01:00",
+            "human_readable_location": "In teilnehmenden Spaces"
+        },
+        {
+            "link": "https://md.ccc-mannheim.de/tdoh-spaces27",
+            "start": "2027-03-27 00:00:00+01:00",
+            "end": "2027-03-28 00:00:00+01:00",
+            "human_readable_location": "In teilnehmenden Spaces"
         }
     ],
     "Schwarzwald-Baar-Heuberg Meet": [
@@ -2970,6 +5196,48 @@
         {
             "start": "2026-02-26",
             "end": "2026-03-01"
+        },
+        {
+            "link": "https://w.icmp.camp/10/",
+            "start": "2025-02-28 00:00:00+01:00",
+            "end": "2025-03-03 00:00:00+01:00",
+            "human_readable_location": "Erlangen, Bavaria",
+            "machine_readable_location": "49.60005,11.00279"
+        },
+        {
+            "link": "https://w.icmp.camp",
+            "start": "2026-02-26 00:00:00+01:00",
+            "end": "2026-03-02 00:00:00+01:00",
+            "human_readable_location": "Erlangen, Bavaria",
+            "machine_readable_location": "49.60008,11.00280"
+        },
+        {
+            "link": "https://w.icmp.camp/10/",
+            "start": "2025-02-28 00:00:00+01:00",
+            "end": "2025-03-03 00:00:00+01:00",
+            "human_readable_location": "Erlangen, Bavaria",
+            "machine_readable_location": "49.60005,11.00279"
+        },
+        {
+            "link": "https://w.icmp.camp",
+            "start": "2026-02-26 00:00:00+01:00",
+            "end": "2026-03-02 00:00:00+01:00",
+            "human_readable_location": "Erlangen, Bavaria",
+            "machine_readable_location": "49.60008,11.00280"
+        },
+        {
+            "link": "https://w.icmp.camp/10/",
+            "start": "2025-02-28 00:00:00+01:00",
+            "end": "2025-03-03 00:00:00+01:00",
+            "human_readable_location": "Erlangen, Bavaria",
+            "machine_readable_location": "49.60005,11.00279"
+        },
+        {
+            "link": "https://w.icmp.camp",
+            "start": "2026-02-26 00:00:00+01:00",
+            "end": "2026-03-02 00:00:00+01:00",
+            "human_readable_location": "Erlangen, Bavaria",
+            "machine_readable_location": "49.60008,11.00280"
         }
     ],
     "Konferenz der Informatikfachschaften": [
@@ -3000,6 +5268,48 @@
             "end": "2026-02-08",
             "human_readable_location": "Chemnitz, Saxony",
             "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chaoschemnitz.de/Winterchaos",
+            "start": "2025-02-08 00:00:00+01:00",
+            "end": "2025-02-09 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://chch.it/Winterchaos",
+            "start": "2026-02-07 00:00:00+01:00",
+            "end": "2026-02-08 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chaoschemnitz.de/Winterchaos",
+            "start": "2025-02-08 00:00:00+01:00",
+            "end": "2025-02-09 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://chch.it/Winterchaos",
+            "start": "2026-02-07 00:00:00+01:00",
+            "end": "2026-02-08 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
+        },
+        {
+            "link": "https://chaoschemnitz.de/Winterchaos",
+            "start": "2025-02-08 00:00:00+01:00",
+            "end": "2025-02-09 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.830633,12.939556"
+        },
+        {
+            "link": "https://chch.it/Winterchaos",
+            "start": "2026-02-07 00:00:00+01:00",
+            "end": "2026-02-08 00:00:00+01:00",
+            "human_readable_location": "Chemnitz, Saxony",
+            "machine_readable_location": "50.81353,12.92939"
         }
     ],
     "InselChaos": [
@@ -3015,6 +5325,48 @@
         {
             "start": "2026-09-04",
             "end": "2026-09-06"
+        },
+        {
+            "link": "https://inselchaos.de/",
+            "start": "2025-09-05 00:00:00+02:00",
+            "end": "2025-09-08 00:00:00+02:00",
+            "human_readable_location": "Bergen auf Rügen, Mecklenburg-Vorpommern",
+            "machine_readable_location": "54.4235467,13.4165578"
+        },
+        {
+            "link": "https://inselchaos.de/",
+            "start": "2026-09-04 00:00:00+02:00",
+            "end": "2026-09-07 00:00:00+02:00",
+            "human_readable_location": "Bergen auf Rügen, Mecklenburg-Vorpommern",
+            "machine_readable_location": "54.4235467,13.4165578"
+        },
+        {
+            "link": "https://inselchaos.de/",
+            "start": "2025-09-05 00:00:00+02:00",
+            "end": "2025-09-08 00:00:00+02:00",
+            "human_readable_location": "Bergen auf Rügen, Mecklenburg-Vorpommern",
+            "machine_readable_location": "54.4235467,13.4165578"
+        },
+        {
+            "link": "https://inselchaos.de/",
+            "start": "2026-09-04 00:00:00+02:00",
+            "end": "2026-09-07 00:00:00+02:00",
+            "human_readable_location": "Bergen auf Rügen, Mecklenburg-Vorpommern",
+            "machine_readable_location": "54.4235467,13.4165578"
+        },
+        {
+            "link": "https://inselchaos.de/",
+            "start": "2025-09-05 00:00:00+02:00",
+            "end": "2025-09-08 00:00:00+02:00",
+            "human_readable_location": "Bergen auf Rügen, Mecklenburg-Vorpommern",
+            "machine_readable_location": "54.4235467,13.4165578"
+        },
+        {
+            "link": "https://inselchaos.de/",
+            "start": "2026-09-04 00:00:00+02:00",
+            "end": "2026-09-07 00:00:00+02:00",
+            "human_readable_location": "Bergen auf Rügen, Mecklenburg-Vorpommern",
+            "machine_readable_location": "54.4235467,13.4165578"
         }
     ],
     "Chaos Feminist Convention": [
@@ -3024,6 +5376,27 @@
             "genre": "Chaos-Event",
             "start": "2025-07-04",
             "end": "2025-07-07",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.6073818,9.9032184"
+        },
+        {
+            "link": "https://www.haecksen.org/chaos-feminist-convention-2025/",
+            "start": "2025-07-04 00:00:00+02:00",
+            "end": "2025-07-07 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.6073818,9.9032184"
+        },
+        {
+            "link": "https://www.haecksen.org/chaos-feminist-convention-2025/",
+            "start": "2025-07-04 00:00:00+02:00",
+            "end": "2025-07-07 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.6073818,9.9032184"
+        },
+        {
+            "link": "https://www.haecksen.org/chaos-feminist-convention-2025/",
+            "start": "2025-07-04 00:00:00+02:00",
+            "end": "2025-07-07 00:00:00+02:00",
             "human_readable_location": "Hamburg",
             "machine_readable_location": "53.6073818,9.9032184"
         }
@@ -3042,6 +5415,48 @@
             "link": "https://wiki.muc.ccc.de/asm:26:start",
             "start": "2026-05-22",
             "end": "2026-05-26",
+            "human_readable_location": "München, Bayern",
+            "machine_readable_location": "48.1536330,11.5607605"
+        },
+        {
+            "link": "https://wiki.muc.ccc.de/asm:25:start",
+            "start": "2025-05-29 00:00:00+02:00",
+            "end": "2025-06-02 00:00:00+02:00",
+            "human_readable_location": "München, Bayern",
+            "machine_readable_location": "48.1536330,11.5607605"
+        },
+        {
+            "link": "https://wiki.muc.ccc.de/asm:26:start",
+            "start": "2026-05-22 00:00:00+02:00",
+            "end": "2026-05-26 00:00:00+02:00",
+            "human_readable_location": "München, Bayern",
+            "machine_readable_location": "48.1536330,11.5607605"
+        },
+        {
+            "link": "https://wiki.muc.ccc.de/asm:25:start",
+            "start": "2025-05-29 00:00:00+02:00",
+            "end": "2025-06-02 00:00:00+02:00",
+            "human_readable_location": "München, Bayern",
+            "machine_readable_location": "48.1536330,11.5607605"
+        },
+        {
+            "link": "https://wiki.muc.ccc.de/asm:26:start",
+            "start": "2026-05-22 00:00:00+02:00",
+            "end": "2026-05-26 00:00:00+02:00",
+            "human_readable_location": "München, Bayern",
+            "machine_readable_location": "48.1536330,11.5607605"
+        },
+        {
+            "link": "https://wiki.muc.ccc.de/asm:25:start",
+            "start": "2025-05-29 00:00:00+02:00",
+            "end": "2025-06-02 00:00:00+02:00",
+            "human_readable_location": "München, Bayern",
+            "machine_readable_location": "48.1536330,11.5607605"
+        },
+        {
+            "link": "https://wiki.muc.ccc.de/asm:26:start",
+            "start": "2026-05-22 00:00:00+02:00",
+            "end": "2026-05-26 00:00:00+02:00",
             "human_readable_location": "München, Bayern",
             "machine_readable_location": "48.1536330,11.5607605"
         }
@@ -3070,6 +5485,27 @@
             "end": "2025-06-09",
             "human_readable_location": "Hildesheim, Niedersachsen",
             "machine_readable_location": "52.1689546,9.9783191"
+        },
+        {
+            "link": "https://blog.freieslabor.org/geekend-neuland-07-08-juni-2025/",
+            "start": "2025-06-07 00:00:00+02:00",
+            "end": "2025-06-09 00:00:00+02:00",
+            "human_readable_location": "Hildesheim, Niedersachsen",
+            "machine_readable_location": "52.1689546,9.9783191"
+        },
+        {
+            "link": "https://blog.freieslabor.org/geekend-neuland-07-08-juni-2025/",
+            "start": "2025-06-07 00:00:00+02:00",
+            "end": "2025-06-09 00:00:00+02:00",
+            "human_readable_location": "Hildesheim, Niedersachsen",
+            "machine_readable_location": "52.1689546,9.9783191"
+        },
+        {
+            "link": "https://blog.freieslabor.org/geekend-neuland-07-08-juni-2025/",
+            "start": "2025-06-07 00:00:00+02:00",
+            "end": "2025-06-09 00:00:00+02:00",
+            "human_readable_location": "Hildesheim, Niedersachsen",
+            "machine_readable_location": "52.1689546,9.9783191"
         }
     ],
     "20 Jahre Labor": [
@@ -3081,6 +5517,27 @@
             "end": "2025-09-01",
             "human_readable_location": "Bochum, North Rhine-Westphalia",
             "machine_readable_location": "51.48091,7.20856"
+        },
+        {
+            "link": "https://wiki.das-labor.org/w/20_jahre_labor",
+            "start": "2025-08-25 00:00:00+02:00",
+            "end": "2025-09-01 00:00:00+02:00",
+            "human_readable_location": "Bochum, North Rhine-Westphalia",
+            "machine_readable_location": "51.48091,7.20856"
+        },
+        {
+            "link": "https://wiki.das-labor.org/w/20_jahre_labor",
+            "start": "2025-08-25 00:00:00+02:00",
+            "end": "2025-09-01 00:00:00+02:00",
+            "human_readable_location": "Bochum, North Rhine-Westphalia",
+            "machine_readable_location": "51.48091,7.20856"
+        },
+        {
+            "link": "https://wiki.das-labor.org/w/20_jahre_labor",
+            "start": "2025-08-25 00:00:00+02:00",
+            "end": "2025-09-01 00:00:00+02:00",
+            "human_readable_location": "Bochum, North Rhine-Westphalia",
+            "machine_readable_location": "51.48091,7.20856"
         }
     ],
     "Mega-Knowledgecamp Saarbrücken": [
@@ -3090,6 +5547,27 @@
             "genre": "Chaos-Event",
             "start": "2025-09-20",
             "end": "2025-09-22",
+            "human_readable_location": "Saarbrücken, Saarland",
+            "machine_readable_location": "49.2353666,6.9725598"
+        },
+        {
+            "link": "https://megakc.hacksaar.de/",
+            "start": "2025-09-20 00:00:00+02:00",
+            "end": "2025-09-22 00:00:00+02:00",
+            "human_readable_location": "Saarbrücken, Saarland",
+            "machine_readable_location": "49.2353666,6.9725598"
+        },
+        {
+            "link": "https://megakc.hacksaar.de/",
+            "start": "2025-09-20 00:00:00+02:00",
+            "end": "2025-09-22 00:00:00+02:00",
+            "human_readable_location": "Saarbrücken, Saarland",
+            "machine_readable_location": "49.2353666,6.9725598"
+        },
+        {
+            "link": "https://megakc.hacksaar.de/",
+            "start": "2025-09-20 00:00:00+02:00",
+            "end": "2025-09-22 00:00:00+02:00",
             "human_readable_location": "Saarbrücken, Saarland",
             "machine_readable_location": "49.2353666,6.9725598"
         }
@@ -3110,6 +5588,48 @@
             "end": "2026-08-24",
             "human_readable_location": "Krebes, Sachsen",
             "machine_readable_location": "50.4183869,11.9903852"
+        },
+        {
+            "link": "https://thereisno.camp/",
+            "start": "2025-08-27 00:00:00+02:00",
+            "end": "2025-09-01 00:00:00+02:00",
+            "human_readable_location": "Möschwitz, Sachsen",
+            "machine_readable_location": "50.5387930,12.1852359"
+        },
+        {
+            "link": "https://thereisno.camp",
+            "start": "2026-08-19 00:00:00+02:00",
+            "end": "2026-08-24 00:00:00+02:00",
+            "human_readable_location": "Krebes, Sachsen",
+            "machine_readable_location": "50.4183869,11.9903852"
+        },
+        {
+            "link": "https://thereisno.camp/",
+            "start": "2025-08-27 00:00:00+02:00",
+            "end": "2025-09-01 00:00:00+02:00",
+            "human_readable_location": "Möschwitz, Sachsen",
+            "machine_readable_location": "50.5387930,12.1852359"
+        },
+        {
+            "link": "https://thereisno.camp",
+            "start": "2026-08-19 00:00:00+02:00",
+            "end": "2026-08-24 00:00:00+02:00",
+            "human_readable_location": "Krebes, Sachsen",
+            "machine_readable_location": "50.4183869,11.9903852"
+        },
+        {
+            "link": "https://thereisno.camp/",
+            "start": "2025-08-27 00:00:00+02:00",
+            "end": "2025-09-01 00:00:00+02:00",
+            "human_readable_location": "Möschwitz, Sachsen",
+            "machine_readable_location": "50.5387930,12.1852359"
+        },
+        {
+            "link": "https://thereisno.camp",
+            "start": "2026-08-19 00:00:00+02:00",
+            "end": "2026-08-24 00:00:00+02:00",
+            "human_readable_location": "Krebes, Sachsen",
+            "machine_readable_location": "50.4183869,11.9903852"
         }
     ],
     "GNU/LinuxDay in Vorarlberg": [
@@ -3125,6 +5645,27 @@
         {
             "start": "2026-09-26",
             "end": "2026-09-26"
+        },
+        {
+            "link": "https://www.linuxday.at/",
+            "start": "2025-09-27 00:00:00+02:00",
+            "end": "2025-09-28 00:00:00+02:00",
+            "human_readable_location": "Dornbirn, Vorarlberg",
+            "machine_readable_location": "47.4138899,9.7230888"
+        },
+        {
+            "link": "https://www.linuxday.at/",
+            "start": "2025-09-27 00:00:00+02:00",
+            "end": "2025-09-28 00:00:00+02:00",
+            "human_readable_location": "Dornbirn, Vorarlberg",
+            "machine_readable_location": "47.4138899,9.7230888"
+        },
+        {
+            "link": "https://www.linuxday.at/",
+            "start": "2025-09-27 00:00:00+02:00",
+            "end": "2025-09-28 00:00:00+02:00",
+            "human_readable_location": "Dornbirn, Vorarlberg",
+            "machine_readable_location": "47.4138899,9.7230888"
         }
     ],
     "20 Jahre C3PB": [
@@ -3136,6 +5677,27 @@
             "end": "2025-07-27",
             "human_readable_location": "Paderborn, Nordrhein-Westfalen",
             "machine_readable_location": "51.7171331,8.7475895"
+        },
+        {
+            "link": "https://cloud.c3pb.de/apps/forms/s/KzfTCz46AsWjjnYmCazY9EiT",
+            "start": "2025-07-26 00:00:00+02:00",
+            "end": "2025-07-27 00:00:00+02:00",
+            "human_readable_location": "Paderborn, Nordrhein-Westfalen",
+            "machine_readable_location": "51.7171331,8.7475895"
+        },
+        {
+            "link": "https://cloud.c3pb.de/apps/forms/s/KzfTCz46AsWjjnYmCazY9EiT",
+            "start": "2025-07-26 00:00:00+02:00",
+            "end": "2025-07-27 00:00:00+02:00",
+            "human_readable_location": "Paderborn, Nordrhein-Westfalen",
+            "machine_readable_location": "51.7171331,8.7475895"
+        },
+        {
+            "link": "https://cloud.c3pb.de/apps/forms/s/KzfTCz46AsWjjnYmCazY9EiT",
+            "start": "2025-07-26 00:00:00+02:00",
+            "end": "2025-07-27 00:00:00+02:00",
+            "human_readable_location": "Paderborn, Nordrhein-Westfalen",
+            "machine_readable_location": "51.7171331,8.7475895"
         }
     ],
     "Rencontres Hivernales du Libre": [
@@ -3145,6 +5707,27 @@
             "genre": "IT-Event",
             "start": "2026-01-23",
             "end": "2026-01-26",
+            "human_readable_location": "Saint-Cergue, Vaud",
+            "machine_readable_location": "46.4473611,6.1448797"
+        },
+        {
+            "link": "https://rencontreshivernalesdulibre.ch/",
+            "start": "2026-01-23 00:00:00+01:00",
+            "end": "2026-01-26 00:00:00+01:00",
+            "human_readable_location": "Saint-Cergue, Vaud",
+            "machine_readable_location": "46.4473611,6.1448797"
+        },
+        {
+            "link": "https://rencontreshivernalesdulibre.ch/",
+            "start": "2026-01-23 00:00:00+01:00",
+            "end": "2026-01-26 00:00:00+01:00",
+            "human_readable_location": "Saint-Cergue, Vaud",
+            "machine_readable_location": "46.4473611,6.1448797"
+        },
+        {
+            "link": "https://rencontreshivernalesdulibre.ch/",
+            "start": "2026-01-23 00:00:00+01:00",
+            "end": "2026-01-26 00:00:00+01:00",
             "human_readable_location": "Saint-Cergue, Vaud",
             "machine_readable_location": "46.4473611,6.1448797"
         }
@@ -3170,6 +5753,27 @@
             "machine_readable_location": "52.5129735,13.4201313",
             "frequency": "Irregular",
             "genre": "Chaos-Event"
+        },
+        {
+            "link": "https://c-base.org/30/",
+            "start": "2025-09-05 00:00:00+02:00",
+            "end": "2025-10-06 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.5129735,13.4201313"
+        },
+        {
+            "link": "https://c-base.org/30/",
+            "start": "2025-09-05 00:00:00+02:00",
+            "end": "2025-10-06 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.5129735,13.4201313"
+        },
+        {
+            "link": "https://c-base.org/30/",
+            "start": "2025-09-05 00:00:00+02:00",
+            "end": "2025-10-06 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.5129735,13.4201313"
         }
     ],
     "10 Jahre Chaostreff Osnabrück": [
@@ -3181,6 +5785,27 @@
             "machine_readable_location": "52.2727679,8.0458517",
             "frequency": "Irregular",
             "genre": "Chaos-Event"
+        },
+        {
+            "link": "https://chaostreff-osnabrueck.de/",
+            "start": "2025-09-06 00:00:00+02:00",
+            "end": "2025-09-07 00:00:00+02:00",
+            "human_readable_location": "Osnabrück, Niedersachsen",
+            "machine_readable_location": "52.2727679,8.0458517"
+        },
+        {
+            "link": "https://chaostreff-osnabrueck.de/",
+            "start": "2025-09-06 00:00:00+02:00",
+            "end": "2025-09-07 00:00:00+02:00",
+            "human_readable_location": "Osnabrück, Niedersachsen",
+            "machine_readable_location": "52.2727679,8.0458517"
+        },
+        {
+            "link": "https://chaostreff-osnabrueck.de/",
+            "start": "2025-09-06 00:00:00+02:00",
+            "end": "2025-09-07 00:00:00+02:00",
+            "human_readable_location": "Osnabrück, Niedersachsen",
+            "machine_readable_location": "52.2727679,8.0458517"
         }
     ],
     "Eaglefurdance": [
@@ -3412,6 +6037,27 @@
             "end": "2026-02-23",
             "human_readable_location": "Ticino, Switzerland",
             "machine_readable_location": "46.01214,8.960704"
+        },
+        {
+            "link": "https://hny.indyfac.ch/",
+            "start": "2026-02-21 00:00:00+01:00",
+            "end": "2026-02-23 00:00:00+01:00",
+            "human_readable_location": "Ticino, Switzerland",
+            "machine_readable_location": "46.01214,8.96070"
+        },
+        {
+            "link": "https://hny.indyfac.ch/",
+            "start": "2026-02-21 00:00:00+01:00",
+            "end": "2026-02-23 00:00:00+01:00",
+            "human_readable_location": "Ticino, Switzerland",
+            "machine_readable_location": "46.01214,8.96070"
+        },
+        {
+            "link": "https://hny.indyfac.ch/",
+            "start": "2026-02-21 00:00:00+01:00",
+            "end": "2026-02-23 00:00:00+01:00",
+            "human_readable_location": "Ticino, Switzerland",
+            "machine_readable_location": "46.01214,8.96070"
         }
     ],
     "Quellc0d3": [
@@ -3423,6 +6069,27 @@
             "end": "2026-09-28",
             "human_readable_location": "Nürnberg, Bavaria",
             "machine_readable_location": "49.45615,11.03069"
+        },
+        {
+            "link": "https://quellcode.0x90.space",
+            "start": "2026-09-25 00:00:00+02:00",
+            "end": "2026-09-28 00:00:00+02:00",
+            "human_readable_location": "Nürnberg, Bavaria",
+            "machine_readable_location": "49.45615,11.03069"
+        },
+        {
+            "link": "https://quellcode.0x90.space",
+            "start": "2026-09-25 00:00:00+02:00",
+            "end": "2026-09-28 00:00:00+02:00",
+            "human_readable_location": "Nürnberg, Bavaria",
+            "machine_readable_location": "49.45615,11.03069"
+        },
+        {
+            "link": "https://quellcode.0x90.space",
+            "start": "2026-09-25 00:00:00+02:00",
+            "end": "2026-09-28 00:00:00+02:00",
+            "human_readable_location": "Nürnberg, Bavaria",
+            "machine_readable_location": "49.45615,11.03069"
         }
     ],
     "spring(); break;": [
@@ -3432,6 +6099,27 @@
             "frequency": "Yearly",
             "start": "2026-03-28",
             "end": "2026-03-29",
+            "human_readable_location": "Bochum, North Rhine-Westphalia",
+            "machine_readable_location": "51.48091,7.20856"
+        },
+        {
+            "link": "https://wiki.das-labor.org/w/Veranstaltung/springbreak_2026",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-29 00:00:00+01:00",
+            "human_readable_location": "Bochum, North Rhine-Westphalia",
+            "machine_readable_location": "51.48091,7.20856"
+        },
+        {
+            "link": "https://wiki.das-labor.org/w/Veranstaltung/springbreak_2026",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-29 00:00:00+01:00",
+            "human_readable_location": "Bochum, North Rhine-Westphalia",
+            "machine_readable_location": "51.48091,7.20856"
+        },
+        {
+            "link": "https://wiki.das-labor.org/w/Veranstaltung/springbreak_2026",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-29 00:00:00+01:00",
             "human_readable_location": "Bochum, North Rhine-Westphalia",
             "machine_readable_location": "51.48091,7.20856"
         }
@@ -3456,6 +6144,27 @@
             "frequency": "Yearly",
             "start": "2026-06-19",
             "end": "2026-06-22",
+            "human_readable_location": "Dortmund, North Rhine-Westphalia",
+            "machine_readable_location": "51.41905,7.50523"
+        },
+        {
+            "link": "https://tickets.do-byte.de/",
+            "start": "2026-06-19 00:00:00+02:00",
+            "end": "2026-06-22 00:00:00+02:00",
+            "human_readable_location": "Dortmund, North Rhine-Westphalia",
+            "machine_readable_location": "51.41905,7.50523"
+        },
+        {
+            "link": "https://tickets.do-byte.de/",
+            "start": "2026-06-19 00:00:00+02:00",
+            "end": "2026-06-22 00:00:00+02:00",
+            "human_readable_location": "Dortmund, North Rhine-Westphalia",
+            "machine_readable_location": "51.41905,7.50523"
+        },
+        {
+            "link": "https://tickets.do-byte.de/",
+            "start": "2026-06-19 00:00:00+02:00",
+            "end": "2026-06-22 00:00:00+02:00",
             "human_readable_location": "Dortmund, North Rhine-Westphalia",
             "machine_readable_location": "51.41905,7.50523"
         }
@@ -3537,6 +6246,27 @@
             "human_readable_location": "Vaihingen, Germany",
             "start": "2026-03-06",
             "end": "2026-03-08"
+        },
+        {
+            "link": "https://blog.selfnet.de/de/blog/2026-01-19-uplink-26",
+            "start": "2026-03-06 00:00:00+01:00",
+            "end": "2026-03-09 00:00:00+01:00",
+            "human_readable_location": "Stuttgart, Baden-Württemberg",
+            "machine_readable_location": "48.7465847,9.1045208"
+        },
+        {
+            "link": "https://blog.selfnet.de/de/blog/2026-01-19-uplink-26",
+            "start": "2026-03-06 00:00:00+01:00",
+            "end": "2026-03-09 00:00:00+01:00",
+            "human_readable_location": "Stuttgart, Baden-Württemberg",
+            "machine_readable_location": "48.7465847,9.1045208"
+        },
+        {
+            "link": "https://blog.selfnet.de/de/blog/2026-01-19-uplink-26",
+            "start": "2026-03-06 00:00:00+01:00",
+            "end": "2026-03-09 00:00:00+01:00",
+            "human_readable_location": "Stuttgart, Baden-Württemberg",
+            "machine_readable_location": "48.7465847,9.1045208"
         }
     ],
     "DANTE": [
@@ -4147,6 +6877,27 @@
             "frequency": "Yearly",
             "human_readable_location": "Hildesheim, Niedersachsen",
             "machine_readable_location": "52.1687551,9.9780141"
+        },
+        {
+            "link": "https://blog.freieslabor.org/geekend-work-in-progress-28-29-maerz-2026/",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-30 00:00:00+02:00",
+            "human_readable_location": "Hildesheim, Niedersachsen",
+            "machine_readable_location": "52.1687551,9.9780141"
+        },
+        {
+            "link": "https://blog.freieslabor.org/geekend-work-in-progress-28-29-maerz-2026/",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-30 00:00:00+02:00",
+            "human_readable_location": "Hildesheim, Niedersachsen",
+            "machine_readable_location": "52.1687551,9.9780141"
+        },
+        {
+            "link": "https://blog.freieslabor.org/geekend-work-in-progress-28-29-maerz-2026/",
+            "start": "2026-03-28 00:00:00+01:00",
+            "end": "2026-03-30 00:00:00+02:00",
+            "human_readable_location": "Hildesheim, Niedersachsen",
+            "machine_readable_location": "52.1687551,9.9780141"
         }
     ],
     "Sesja Linuksowa": [
@@ -4366,6 +7117,22 @@
         {
             "start": "2026-12-05",
             "end": "2026-12-05"
+        },
+        {
+            "start": "2027-10-02",
+            "end": "2027-10-02"
+        },
+        {
+            "start": "2027-12-04",
+            "end": "2027-12-04"
+        },
+        {
+            "start": "2027-03-13",
+            "end": "2027-03-13"
+        },
+        {
+            "start": "2027-06-05",
+            "end": "2027-06-05"
         }
     ],
     "Kinky Pleasures": [
@@ -4596,6 +7363,27 @@
             "genre": "Chaos-Event",
             "human_readable_location": "Hamburg",
             "machine_readable_location": "53.4577701,9.9859455"
+        },
+        {
+            "link": "https://didays.de",
+            "start": "2026-10-02 00:00:00+02:00",
+            "end": "2026-10-05 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.4577701,9.9859455"
+        },
+        {
+            "link": "https://didays.de",
+            "start": "2026-10-02 00:00:00+02:00",
+            "end": "2026-10-05 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.4577701,9.9859455"
+        },
+        {
+            "link": "https://didays.de",
+            "start": "2026-10-02 00:00:00+02:00",
+            "end": "2026-10-05 00:00:00+02:00",
+            "human_readable_location": "Hamburg",
+            "machine_readable_location": "53.4577701,9.9859455"
         }
     ],
     "BayTeX": [
@@ -4620,6 +7408,27 @@
             "end": "2026-09-27",
             "human_readable_location": "Saarbrücken, Germany",
             "machine_readable_location": "49.235362,6.972563"
+        },
+        {
+            "link": "https://megakc.hacksaar.de",
+            "start": "2026-09-25 00:00:00+02:00",
+            "end": "2026-09-27 00:00:00+02:00",
+            "human_readable_location": "Saarbrücken, Saarland",
+            "machine_readable_location": "49.2355533,6.9728967"
+        },
+        {
+            "link": "https://megakc.hacksaar.de",
+            "start": "2026-09-25 00:00:00+02:00",
+            "end": "2026-09-27 00:00:00+02:00",
+            "human_readable_location": "Saarbrücken, Saarland",
+            "machine_readable_location": "49.2355533,6.9728967"
+        },
+        {
+            "link": "https://megakc.hacksaar.de",
+            "start": "2026-09-25 00:00:00+02:00",
+            "end": "2026-09-27 00:00:00+02:00",
+            "human_readable_location": "Saarbrücken, Saarland",
+            "machine_readable_location": "49.2355533,6.9728967"
         }
     ],
     "Open Source Conference Luxembourg": [
@@ -4746,6 +7555,27 @@
             "machine_readable_location": "52.5129735,13.4201313",
             "genre": "IT-Event",
             "frequency": "Yearly"
+        },
+        {
+            "link": "https://berlinfedi.day",
+            "start": "2026-09-11 00:00:00+02:00",
+            "end": "2026-09-14 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.5129735,13.4201313"
+        },
+        {
+            "link": "https://berlinfedi.day",
+            "start": "2026-09-11 00:00:00+02:00",
+            "end": "2026-09-14 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.5129735,13.4201313"
+        },
+        {
+            "link": "https://berlinfedi.day",
+            "start": "2026-09-11 00:00:00+02:00",
+            "end": "2026-09-14 00:00:00+02:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.5129735,13.4201313"
         }
     ],
     "Pi and More": [
@@ -4757,6 +7587,27 @@
             "machine_readable_location": "49.6080794,7.1693320",
             "genre": "IT-Event",
             "frequency": "Yearly"
+        },
+        {
+            "link": "https://piandmore.de/de/conference/pam14/",
+            "start": "2026-09-26 00:00:00+02:00",
+            "end": "2026-09-27 00:00:00+02:00",
+            "human_readable_location": "Trierweiler, Rheinland-Pfalz",
+            "machine_readable_location": "49.6080794,7.1693320"
+        },
+        {
+            "link": "https://piandmore.de/de/conference/pam14/",
+            "start": "2026-09-26 00:00:00+02:00",
+            "end": "2026-09-27 00:00:00+02:00",
+            "human_readable_location": "Trierweiler, Rheinland-Pfalz",
+            "machine_readable_location": "49.6080794,7.1693320"
+        },
+        {
+            "link": "https://piandmore.de/de/conference/pam14/",
+            "start": "2026-09-26 00:00:00+02:00",
+            "end": "2026-09-27 00:00:00+02:00",
+            "human_readable_location": "Trierweiler, Rheinland-Pfalz",
+            "machine_readable_location": "49.6080794,7.1693320"
         }
     ],
     "HackFest": [
@@ -4854,6 +7705,27 @@
             "end": "2026-10-12",
             "human_readable_location": "Hünfeld, Hessen",
             "machine_readable_location": "50.6690419,9.7656823"
+        },
+        {
+            "link": "https://mostly.harmless.world/",
+            "start": "2026-10-09 00:00:00+02:00",
+            "end": "2026-10-12 00:00:00+02:00",
+            "human_readable_location": "Hünfeld, Hessen",
+            "machine_readable_location": "50.6690419,9.7656823"
+        },
+        {
+            "link": "https://mostly.harmless.world/",
+            "start": "2026-10-09 00:00:00+02:00",
+            "end": "2026-10-12 00:00:00+02:00",
+            "human_readable_location": "Hünfeld, Hessen",
+            "machine_readable_location": "50.6690419,9.7656823"
+        },
+        {
+            "link": "https://mostly.harmless.world/",
+            "start": "2026-10-09 00:00:00+02:00",
+            "end": "2026-10-12 00:00:00+02:00",
+            "human_readable_location": "Hünfeld, Hessen",
+            "machine_readable_location": "50.6690419,9.7656823"
         }
     ],
     "FIfFKon": [
@@ -4863,6 +7735,27 @@
             "end": "2026-11-02",
             "genre": "Misc.",
             "frequency": "Yearly",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.5519035,13.4311632"
+        },
+        {
+            "link": "https://www.fiffkon.de/",
+            "start": "2026-10-30 00:00:00+01:00",
+            "end": "2026-11-02 00:00:00+01:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.5519035,13.4311632"
+        },
+        {
+            "link": "https://www.fiffkon.de/",
+            "start": "2026-10-30 00:00:00+01:00",
+            "end": "2026-11-02 00:00:00+01:00",
+            "human_readable_location": "Berlin",
+            "machine_readable_location": "52.5519035,13.4311632"
+        },
+        {
+            "link": "https://www.fiffkon.de/",
+            "start": "2026-10-30 00:00:00+01:00",
+            "end": "2026-11-02 00:00:00+01:00",
             "human_readable_location": "Berlin",
             "machine_readable_location": "52.5519035,13.4311632"
         }
@@ -4970,6 +7863,27 @@
             "end": "2026-10-25",
             "frequency": "Yearly",
             "genre": "Chaos-Event",
+            "human_readable_location": "Erfurt, Thüringen",
+            "machine_readable_location": "50.9827725,11.0394147"
+        },
+        {
+            "link": "https://technikkultur-erfurt.de/bytespeicher/",
+            "start": "2026-10-24 00:00:00+02:00",
+            "end": "2026-10-25 00:00:00+02:00",
+            "human_readable_location": "Erfurt, Thüringen",
+            "machine_readable_location": "50.9827725,11.0394147"
+        },
+        {
+            "link": "https://technikkultur-erfurt.de/bytespeicher/",
+            "start": "2026-10-24 00:00:00+02:00",
+            "end": "2026-10-25 00:00:00+02:00",
+            "human_readable_location": "Erfurt, Thüringen",
+            "machine_readable_location": "50.9827725,11.0394147"
+        },
+        {
+            "link": "https://technikkultur-erfurt.de/bytespeicher/",
+            "start": "2026-10-24 00:00:00+02:00",
+            "end": "2026-10-25 00:00:00+02:00",
             "human_readable_location": "Erfurt, Thüringen",
             "machine_readable_location": "50.9827725,11.0394147"
         }
@@ -5091,5 +8005,17 @@
         ],
         "human_readable_location": "Karlsruhe, Baden-Württemberg",
         "machine_readable_location": "49.0068705,8.4034195"
-    }
+    },
+    "European Open Source Awards": [
+        {
+            "link": "https://awards.europeanopensource.academy/",
+            "foss_events_link": "https://foss.events/2027/01-28-european-open-source-awards-2027.html",
+            "genre": "IT-Event",
+            "frequency": "Yearly",
+            "start": "2027-01-28",
+            "end": "2027-01-28",
+            "human_readable_location": "Brussels, Belgium",
+            "machine_readable_location": "50.8467372,4.3524930"
+        }
+    ]
 }
